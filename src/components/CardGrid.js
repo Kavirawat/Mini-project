@@ -4,3 +4,4 @@
 // patch 0030 (2025-01-02 10:59): test(ui): cover empty and error state fallbacks
 // patch 0032 (2025-01-02 11:58): test(ui): cover empty and error state fallbacks
 // patch 0033 (2025-01-02 12:02): test(ui): cover empty and error state fallbacks
+// patch 0034 (2025-01-02 12:29): refactor(ui): extract reusable card skeleton state
