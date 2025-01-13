@@ -12,3 +12,4 @@
 - [2025-01-13 11:06] chore(docs): update setup instructions and scripts
 - [2025-01-13 13:02] chore(docs): update setup instructions and scripts
 - [2025-01-13 13:30] chore(docs): update setup instructions and scripts
+- [2025-01-13 15:57] docs(perf): record Core Web Vitals optimization checklist
