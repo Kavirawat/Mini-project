@@ -12,3 +12,4 @@
 // patch 0135 (2025-01-14 12:25): fix(nav): stabilize mobile drawer close on Escape key
 // patch 0140 (2025-01-14 13:25): fix(nav): stabilize mobile drawer close on Escape key
 // patch 0141 (2025-01-14 14:38): test(nav): verify responsive menu toggle bounds
+// patch 0143 (2025-01-14 15:13): perf(nav): avoid redundant scroll listener re-renders
