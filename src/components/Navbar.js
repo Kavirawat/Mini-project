@@ -10,3 +10,4 @@
 // patch 0133 (2025-01-14 11:40): feat(nav): add sticky header alignment and keyboard focus state
 // patch 0134 (2025-01-14 12:01): perf(nav): avoid redundant scroll listener re-renders
 // patch 0135 (2025-01-14 12:25): fix(nav): stabilize mobile drawer close on Escape key
+// patch 0140 (2025-01-14 13:25): fix(nav): stabilize mobile drawer close on Escape key
