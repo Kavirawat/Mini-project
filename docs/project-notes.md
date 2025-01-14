@@ -27,3 +27,4 @@
 - [2025-01-14 15:37] docs(arch): document design tokens and spacing grid
 - [2025-01-14 16:40] docs(a11y): add keyboard navigation audit notes
 - [2025-01-14 17:18] docs(a11y): add keyboard navigation audit notes
+- [2025-01-14 17:45] docs(a11y): add keyboard navigation audit notes
