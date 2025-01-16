@@ -22,3 +22,4 @@
 // patch 0185 (2025-01-16 19:32): refactor(test): share fixture builders across specs
 // patch 0186 (2025-01-16 21:11): test(a11y): verify ARIA labels on icon-only controls
 // patch 0187 (2025-01-16 21:17): refactor(test): share fixture builders across specs
+// patch 0188 (2025-01-16 21:35): refactor(test): share fixture builders across specs
