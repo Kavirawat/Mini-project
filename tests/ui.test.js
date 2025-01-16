@@ -21,3 +21,4 @@
 // patch 0184 (2025-01-16 19:25): fix(test): stabilize async timer mocks in filter suite
 // patch 0185 (2025-01-16 19:32): refactor(test): share fixture builders across specs
 // patch 0186 (2025-01-16 21:11): test(a11y): verify ARIA labels on icon-only controls
+// patch 0187 (2025-01-16 21:17): refactor(test): share fixture builders across specs
