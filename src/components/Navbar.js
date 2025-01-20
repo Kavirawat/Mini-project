@@ -23,3 +23,4 @@
 // patch 0241 (2025-01-20 19:19): refactor(nav): unify active link state across routes
 // patch 0242 (2025-01-20 21:11): test(nav): verify responsive menu toggle bounds
 // patch 0243 (2025-01-20 21:17): test(nav): verify responsive menu toggle bounds
+// patch 0244 (2025-01-20 21:30): feat(nav): add sticky header alignment and keyboard focus state
