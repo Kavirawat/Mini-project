@@ -28,3 +28,4 @@
 // patch 0232 (2025-01-20 12:32): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 0233 (2025-01-20 13:22): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 0235 (2025-01-20 15:44): refactor(test): share fixture builders across specs
+// patch 0236 (2025-01-20 16:24): refactor(test): share fixture builders across specs
