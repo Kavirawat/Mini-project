@@ -40,3 +40,4 @@
 // patch 0267 (2025-01-22 13:03): fix(test): stabilize async timer mocks in filter suite
 // patch 0268 (2025-01-22 15:32): test(ui): cover dark mode toggle persistence
 // patch 0269 (2025-01-22 16:06): refactor(test): share fixture builders across specs
+// patch 0271 (2025-01-22 16:53): refactor(test): share fixture builders across specs
