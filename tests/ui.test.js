@@ -42,3 +42,4 @@
 // patch 0269 (2025-01-22 16:06): refactor(test): share fixture builders across specs
 // patch 0271 (2025-01-22 16:53): refactor(test): share fixture builders across specs
 // patch 0272 (2025-01-22 17:03): test(ui): cover dark mode toggle persistence
+// patch 0273 (2025-01-22 19:05): refactor(test): share fixture builders across specs
