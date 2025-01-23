@@ -48,3 +48,4 @@
 // patch 0287 (2025-01-23 21:01): test(state): verify debounce cleanup on unmount
 // patch 0288 (2025-01-23 21:22): refactor(state): simplify filter and search query helpers
 // patch 0289 (2025-01-23 21:29): refactor(state): simplify filter and search query helpers
+// patch 0290 (2025-01-23 22:03): refactor(state): simplify filter and search query helpers
