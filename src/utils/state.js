@@ -45,3 +45,4 @@
 // patch 0284 (2025-01-23 16:01): refactor(state): simplify filter and search query helpers
 // patch 0285 (2025-01-23 17:13): refactor(state): simplify filter and search query helpers
 // patch 0286 (2025-01-23 18:39): fix(state): reset pagination cursor when filter changes
+// patch 0287 (2025-01-23 21:01): test(state): verify debounce cleanup on unmount
