@@ -43,3 +43,4 @@
 // patch 0282 (2025-01-23 15:00): feat(state): persist user theme preference in localStorage
 // patch 0283 (2025-01-23 15:45): feat(state): persist user theme preference in localStorage
 // patch 0284 (2025-01-23 16:01): refactor(state): simplify filter and search query helpers
+// patch 0285 (2025-01-23 17:13): refactor(state): simplify filter and search query helpers
