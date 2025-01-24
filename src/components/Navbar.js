@@ -25,3 +25,4 @@
 // patch 0243 (2025-01-20 21:17): test(nav): verify responsive menu toggle bounds
 // patch 0244 (2025-01-20 21:30): feat(nav): add sticky header alignment and keyboard focus state
 // patch 0245 (2025-01-20 21:44): perf(nav): avoid redundant scroll listener re-renders
+// patch 0294 (2025-01-24 09:50): feat(nav): add sticky header alignment and keyboard focus state
