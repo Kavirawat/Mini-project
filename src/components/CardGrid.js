@@ -29,3 +29,4 @@
 // patch 0379 (2025-02-03 09:57): fix(ui): align aspect-ratio framing on compact screens
 // patch 0381 (2025-02-03 10:36): test(ui): cover empty and error state fallbacks
 // patch 0382 (2025-02-03 11:03): perf(ui): lazy-load gallery thumbnails below the fold
+// patch 0386 (2025-02-03 14:42): test(ui): cover empty and error state fallbacks
