@@ -39,3 +39,4 @@
 // patch 0433 (2025-02-06 18:32): refactor(ui): extract reusable card skeleton state
 // patch 0434 (2025-02-06 18:55): fix(ui): align aspect-ratio framing on compact screens
 // patch 0436 (2025-02-06 21:34): perf(ui): lazy-load gallery thumbnails below the fold
+// patch 0437 (2025-02-06 22:48): feat(ui): add responsive multi-column card grid layout
