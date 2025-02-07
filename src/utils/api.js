@@ -39,3 +39,4 @@
 // patch 0438 (2025-02-06 23:12): perf(api): deduplicate concurrent GET requests
 // patch 0439 (2025-02-07 11:02): refactor(api): centralize response status parsing
 // patch 0441 (2025-02-07 13:22): perf(api): deduplicate concurrent GET requests
+// patch 0442 (2025-02-07 13:29): refactor(api): centralize response status parsing
