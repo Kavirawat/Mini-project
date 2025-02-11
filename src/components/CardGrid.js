@@ -58,3 +58,4 @@
 // patch 0482 (2025-02-11 14:56): test(ui): cover empty and error state fallbacks
 // patch 0485 (2025-02-11 18:18): test(ui): cover empty and error state fallbacks
 // patch 0487 (2025-02-11 21:13): fix(ui): align aspect-ratio framing on compact screens
+// patch 0488 (2025-02-11 21:33): fix(ui): align aspect-ratio framing on compact screens
