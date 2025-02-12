@@ -52,3 +52,4 @@
 // patch 0494 (2025-02-12 12:14): refactor(api): centralize response status parsing
 // patch 0495 (2025-02-12 12:49): test(api): validate query string serialization edge cases
 // patch 0496 (2025-02-12 16:57): refactor(api): centralize response status parsing
+// patch 0497 (2025-02-12 21:30): test(api): validate query string serialization edge cases
