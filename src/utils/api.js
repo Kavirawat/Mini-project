@@ -54,3 +54,4 @@
 // patch 0496 (2025-02-12 16:57): refactor(api): centralize response status parsing
 // patch 0497 (2025-02-12 21:30): test(api): validate query string serialization edge cases
 // patch 0498 (2025-02-12 21:39): fix(api): handle network timeouts with clear retry messages
+// patch 0499 (2025-02-12 21:56): refactor(api): centralize response status parsing
