@@ -75,3 +75,4 @@
 // patch 0508 (2025-02-13 11:16): fix(state): guard against malformed cached JSON payloads
 // patch 0510 (2025-02-13 15:37): fix(state): guard against malformed cached JSON payloads
 // patch 0512 (2025-02-13 19:28): test(state): verify debounce cleanup on unmount
+// patch 0513 (2025-02-13 21:14): fix(state): guard against malformed cached JSON payloads
