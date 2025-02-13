@@ -68,3 +68,4 @@
 // patch 0517 (2025-02-13 23:10): fix(api): handle network timeouts with clear retry messages
 // patch 0518 (2025-02-13 23:26): perf(api): deduplicate concurrent GET requests
 // patch 0520 (2025-02-13 23:35): perf(api): deduplicate concurrent GET requests
+// patch 0521 (2025-02-13 23:43): fix(api): handle network timeouts with clear retry messages
