@@ -80,3 +80,4 @@
 // patch 0545 (2025-02-18 11:50): test(a11y): verify ARIA labels on icon-only controls
 // patch 0546 (2025-02-18 12:23): test(ui): cover dark mode toggle persistence
 // patch 0547 (2025-02-18 13:01): test(a11y): verify ARIA labels on icon-only controls
+// patch 0548 (2025-02-18 13:07): refactor(test): share fixture builders across specs
