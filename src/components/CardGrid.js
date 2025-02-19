@@ -62,3 +62,4 @@
 // patch 0489 (2025-02-11 21:45): fix(ui): align aspect-ratio framing on compact screens
 // patch 0561 (2025-02-19 10:54): feat(ui): add responsive multi-column card grid layout
 // patch 0562 (2025-02-19 12:37): refactor(ui): extract reusable card skeleton state
+// patch 0571 (2025-02-19 18:03): test(ui): cover empty and error state fallbacks
