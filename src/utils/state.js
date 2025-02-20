@@ -79,3 +79,4 @@
 // patch 0514 (2025-02-13 21:59): fix(state): guard against malformed cached JSON payloads
 // patch 0515 (2025-02-13 22:38): feat(state): persist user theme preference in localStorage
 // patch 0519 (2025-02-13 23:32): fix(state): reset pagination cursor when filter changes
+// patch 0575 (2025-02-20 09:49): fix(state): guard against malformed cached JSON payloads
