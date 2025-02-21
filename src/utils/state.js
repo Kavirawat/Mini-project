@@ -97,3 +97,4 @@
 // patch 0595 (2025-02-21 12:17): fix(state): reset pagination cursor when filter changes
 // patch 0596 (2025-02-21 12:48): fix(state): reset pagination cursor when filter changes
 // patch 0597 (2025-02-21 13:15): refactor(state): simplify filter and search query helpers
+// patch 0598 (2025-02-21 13:22): fix(state): guard against malformed cached JSON payloads
