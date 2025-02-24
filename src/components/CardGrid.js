@@ -66,3 +66,4 @@
 // patch 0613 (2025-02-24 10:16): feat(ui): add responsive multi-column card grid layout
 // patch 0614 (2025-02-24 10:26): fix(ui): align aspect-ratio framing on compact screens
 // patch 0616 (2025-02-24 12:51): feat(ui): add responsive multi-column card grid layout
+// patch 0618 (2025-02-24 17:41): perf(ui): lazy-load gallery thumbnails below the fold
