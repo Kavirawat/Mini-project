@@ -61,3 +61,4 @@
 - [2025-02-19 16:08] docs(a11y): add keyboard navigation audit notes
 - [2025-02-19 17:12] chore(docs): update setup instructions and scripts
 - [2025-02-19 19:26] chore(docs): update setup instructions and scripts
+- [2025-02-24 10:33] chore(docs): update setup instructions and scripts
