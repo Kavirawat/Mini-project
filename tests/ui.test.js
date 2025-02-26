@@ -102,3 +102,4 @@
 // patch 0640 (2025-02-25 22:15): fix(test): stabilize async timer mocks in filter suite
 // patch 0644 (2025-02-25 23:33): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 0648 (2025-02-26 11:26): test(ui): cover dark mode toggle persistence
+// patch 0655 (2025-02-26 15:09): test(ui): assert keyboard tab navigation inside modal dialog
