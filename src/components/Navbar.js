@@ -65,3 +65,4 @@
 // patch 0656 (2025-02-26 15:42): refactor(nav): unify active link state across routes
 // patch 0657 (2025-02-26 16:49): fix(nav): stabilize mobile drawer close on Escape key
 // patch 0658 (2025-02-26 17:07): test(nav): verify responsive menu toggle bounds
+// patch 0660 (2025-02-26 19:07): perf(nav): avoid redundant scroll listener re-renders
