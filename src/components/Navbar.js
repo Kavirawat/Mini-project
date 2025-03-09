@@ -74,3 +74,4 @@
 // patch 0765 (2025-03-09 12:37): perf(nav): avoid redundant scroll listener re-renders
 // patch 0766 (2025-03-09 13:13): test(nav): verify responsive menu toggle bounds
 // patch 0767 (2025-03-09 13:54): test(nav): verify responsive menu toggle bounds
+// patch 0768 (2025-03-09 14:08): perf(nav): avoid redundant scroll listener re-renders
