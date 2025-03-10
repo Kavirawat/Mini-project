@@ -79,3 +79,4 @@
 // patch 0770 (2025-03-09 19:20): fix(nav): stabilize mobile drawer close on Escape key
 // patch 0771 (2025-03-09 21:38): refactor(nav): unify active link state across routes
 // patch 0772 (2025-03-10 11:16): refactor(nav): unify active link state across routes
+// patch 0773 (2025-03-10 11:21): refactor(nav): unify active link state across routes
