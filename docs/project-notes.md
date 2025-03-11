@@ -79,3 +79,4 @@
 - [2025-03-11 12:40] docs(ui): expand responsive testing checklist
 - [2025-03-11 13:18] docs(ui): expand responsive testing checklist
 - [2025-03-11 14:47] docs(ui): expand responsive testing checklist
+- [2025-03-11 19:01] docs(perf): record Core Web Vitals optimization checklist
