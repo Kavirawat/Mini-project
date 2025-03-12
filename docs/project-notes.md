@@ -93,3 +93,4 @@
 - [2025-03-12 12:41] docs(perf): record Core Web Vitals optimization checklist
 - [2025-03-12 13:01] docs(arch): document design tokens and spacing grid
 - [2025-03-12 15:42] docs(arch): document design tokens and spacing grid
+- [2025-03-12 17:28] docs(a11y): add keyboard navigation audit notes
