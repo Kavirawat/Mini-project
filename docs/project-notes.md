@@ -103,3 +103,4 @@
 - [2025-03-13 14:37] docs(arch): document design tokens and spacing grid
 - [2025-03-13 14:48] docs(arch): document design tokens and spacing grid
 - [2025-03-13 15:13] docs(arch): document design tokens and spacing grid
+- [2025-03-13 15:32] docs(perf): record Core Web Vitals optimization checklist
