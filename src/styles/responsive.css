@@ -139,3 +139,4 @@
 /* patch 0860 (2025-03-17 16:18): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 0861 (2025-03-17 16:26): perf(layout): remove unused animation keyframes */
 /* patch 0862 (2025-03-17 16:40): fix(layout): prevent horizontal overflow at 320px viewport */
+/* patch 0863 (2025-03-17 16:54): fix(layout): preserve safe-area bottom padding on mobile */
