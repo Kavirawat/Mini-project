@@ -121,3 +121,4 @@
 /* patch 0825 (2025-03-12 14:39): fix(layout): preserve safe-area bottom padding on mobile */
 /* patch 0826 (2025-03-12 15:20): fix(layout): preserve safe-area bottom padding on mobile */
 /* patch 0829 (2025-03-12 17:43): perf(layout): remove unused animation keyframes */
+/* patch 0845 (2025-03-17 09:56): fix(layout): prevent horizontal overflow at 320px viewport */
