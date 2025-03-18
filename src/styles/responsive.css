@@ -145,3 +145,4 @@
 /* patch 0866 (2025-03-17 18:22): fix(layout): preserve safe-area bottom padding on mobile */
 /* patch 0867 (2025-03-18 10:47): feat(layout): add fluid clamp typography scale */
 /* patch 0868 (2025-03-18 11:05): fix(layout): preserve safe-area bottom padding on mobile */
+/* patch 0871 (2025-03-18 12:26): fix(layout): prevent horizontal overflow at 320px viewport */
