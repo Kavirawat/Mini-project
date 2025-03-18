@@ -101,3 +101,4 @@
 // patch 0763 (2025-03-09 10:49): refactor(api): centralize response status parsing
 // patch 0869 (2025-03-18 11:23): fix(api): handle network timeouts with clear retry messages
 // patch 0870 (2025-03-18 12:12): perf(api): deduplicate concurrent GET requests
+// patch 0874 (2025-03-18 19:16): fix(api): handle network timeouts with clear retry messages
