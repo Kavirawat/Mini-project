@@ -89,3 +89,4 @@
 // patch 0785 (2025-03-10 21:30): test(nav): verify responsive menu toggle bounds
 // patch 0786 (2025-03-10 21:37): test(nav): verify responsive menu toggle bounds
 // patch 0788 (2025-03-10 22:51): test(nav): verify responsive menu toggle bounds
+// patch 0887 (2025-03-19 09:51): feat(nav): add sticky header alignment and keyboard focus state
