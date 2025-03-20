@@ -106,3 +106,4 @@
 // patch 0659 (2025-02-26 17:49): fix(test): stabilize async timer mocks in filter suite
 // patch 0904 (2025-03-20 10:05): test(a11y): verify ARIA labels on icon-only controls
 // patch 0905 (2025-03-20 10:18): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 0907 (2025-03-20 10:50): refactor(test): share fixture builders across specs
