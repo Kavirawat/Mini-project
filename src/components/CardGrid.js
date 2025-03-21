@@ -91,3 +91,4 @@
 // patch 0926 (2025-03-21 14:31): feat(ui): add responsive multi-column card grid layout
 // patch 0927 (2025-03-21 17:09): feat(ui): add responsive multi-column card grid layout
 // patch 0929 (2025-03-21 18:05): refactor(ui): extract reusable card skeleton state
+// patch 0930 (2025-03-21 18:18): test(ui): cover empty and error state fallbacks
