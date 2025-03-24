@@ -111,3 +111,4 @@
 // patch 0955 (2025-03-24 12:59): perf(nav): avoid redundant scroll listener re-renders
 // patch 0956 (2025-03-24 14:30): test(nav): verify responsive menu toggle bounds
 // patch 0957 (2025-03-24 14:54): feat(nav): add sticky header alignment and keyboard focus state
+// patch 0958 (2025-03-24 15:12): refactor(nav): unify active link state across routes
