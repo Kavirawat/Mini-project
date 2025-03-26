@@ -131,3 +131,4 @@
 // patch 0994 (2025-03-26 14:53): perf(nav): avoid redundant scroll listener re-renders
 // patch 0995 (2025-03-26 15:05): perf(nav): avoid redundant scroll listener re-renders
 // patch 0996 (2025-03-26 15:52): refactor(nav): unify active link state across routes
+// patch 0997 (2025-03-26 19:38): refactor(nav): unify active link state across routes
