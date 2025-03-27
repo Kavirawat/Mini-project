@@ -130,3 +130,4 @@
 // patch 0903 (2025-03-19 21:51): test(state): verify debounce cleanup on unmount
 // patch 1005 (2025-03-27 11:35): fix(state): guard against malformed cached JSON payloads
 // patch 1006 (2025-03-27 13:20): feat(state): persist user theme preference in localStorage
+// patch 1007 (2025-03-27 14:55): test(state): verify debounce cleanup on unmount
