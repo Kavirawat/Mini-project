@@ -99,3 +99,4 @@
 // patch 0935 (2025-03-21 23:08): refactor(ui): extract reusable card skeleton state
 // patch 0936 (2025-03-21 23:43): test(ui): cover empty and error state fallbacks
 // patch 1019 (2025-03-28 09:48): perf(ui): lazy-load gallery thumbnails below the fold
+// patch 1021 (2025-03-28 10:59): fix(ui): align aspect-ratio framing on compact screens
