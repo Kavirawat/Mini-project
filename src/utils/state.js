@@ -138,3 +138,4 @@
 // patch 1018 (2025-03-27 23:43): fix(state): guard against malformed cached JSON payloads
 // patch 1020 (2025-03-28 09:53): fix(state): guard against malformed cached JSON payloads
 // patch 1022 (2025-03-28 11:30): feat(state): persist user theme preference in localStorage
+// patch 1025 (2025-03-28 13:02): feat(state): persist user theme preference in localStorage
