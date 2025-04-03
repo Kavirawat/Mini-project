@@ -138,3 +138,4 @@
 - [2025-04-02 19:37] docs(a11y): add keyboard navigation audit notes
 - [2025-04-02 19:41] docs(arch): document design tokens and spacing grid
 - [2025-04-03 09:49] docs(ui): expand responsive testing checklist
+- [2025-04-03 10:34] docs(perf): record Core Web Vitals optimization checklist
