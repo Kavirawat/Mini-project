@@ -145,3 +145,4 @@
 // patch 1042 (2025-03-31 17:48): test(nav): verify responsive menu toggle bounds
 // patch 1046 (2025-03-31 21:08): fix(nav): stabilize mobile drawer close on Escape key
 // patch 1094 (2025-04-04 10:32): refactor(nav): unify active link state across routes
+// patch 1095 (2025-04-04 10:51): perf(nav): avoid redundant scroll listener re-renders
