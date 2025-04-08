@@ -152,3 +152,4 @@
 // patch 1106 (2025-04-04 22:39): perf(nav): avoid redundant scroll listener re-renders
 // patch 1133 (2025-04-08 09:48): perf(nav): avoid redundant scroll listener re-renders
 // patch 1134 (2025-04-08 09:59): perf(nav): avoid redundant scroll listener re-renders
+// patch 1135 (2025-04-08 10:45): fix(nav): stabilize mobile drawer close on Escape key
