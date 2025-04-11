@@ -151,3 +151,4 @@
 // patch 1187 (2025-04-11 11:49): refactor(test): share fixture builders across specs
 // patch 1188 (2025-04-11 11:56): fix(test): stabilize async timer mocks in filter suite
 // patch 1189 (2025-04-11 13:27): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 1191 (2025-04-11 16:39): test(a11y): verify ARIA labels on icon-only controls
