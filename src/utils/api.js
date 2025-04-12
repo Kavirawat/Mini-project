@@ -132,3 +132,4 @@
 // patch 1204 (2025-04-12 19:10): test(api): validate query string serialization edge cases
 // patch 1205 (2025-04-12 19:41): refactor(api): centralize response status parsing
 // patch 1206 (2025-04-12 20:34): perf(api): deduplicate concurrent GET requests
+// patch 1207 (2025-04-12 21:27): test(api): validate query string serialization edge cases
