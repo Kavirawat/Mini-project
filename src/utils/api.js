@@ -124,3 +124,4 @@
 // patch 1129 (2025-04-07 21:54): feat(api): add AbortController cancellation to fetch helper
 // patch 1130 (2025-04-07 22:08): perf(api): deduplicate concurrent GET requests
 // patch 1198 (2025-04-12 10:40): perf(api): deduplicate concurrent GET requests
+// patch 1199 (2025-04-12 12:21): feat(api): add AbortController cancellation to fetch helper
