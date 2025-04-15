@@ -162,3 +162,4 @@
 - [2025-04-15 11:38] docs(a11y): add keyboard navigation audit notes
 - [2025-04-15 14:49] docs(a11y): add keyboard navigation audit notes
 - [2025-04-15 15:33] docs(a11y): add keyboard navigation audit notes
+- [2025-04-15 15:36] chore(docs): update setup instructions and scripts
