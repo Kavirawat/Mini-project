@@ -180,3 +180,4 @@
 - [2025-04-24 16:34] docs(a11y): add keyboard navigation audit notes
 - [2025-04-24 17:13] docs(arch): document design tokens and spacing grid
 - [2025-04-24 18:49] chore(docs): update setup instructions and scripts
+- [2025-04-24 21:15] chore(docs): update setup instructions and scripts
