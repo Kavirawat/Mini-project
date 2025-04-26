@@ -136,3 +136,4 @@
 // patch 1208 (2025-04-12 21:53): feat(api): add AbortController cancellation to fetch helper
 // patch 1209 (2025-04-12 22:14): perf(api): deduplicate concurrent GET requests
 // patch 1337 (2025-04-26 11:52): fix(api): handle network timeouts with clear retry messages
+// patch 1340 (2025-04-26 13:45): test(api): validate query string serialization edge cases
