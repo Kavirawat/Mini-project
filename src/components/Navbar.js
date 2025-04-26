@@ -204,3 +204,4 @@
 // patch 1336 (2025-04-26 11:39): refactor(nav): unify active link state across routes
 // patch 1338 (2025-04-26 12:41): test(nav): verify responsive menu toggle bounds
 // patch 1339 (2025-04-26 12:48): refactor(nav): unify active link state across routes
+// patch 1341 (2025-04-26 16:46): test(nav): verify responsive menu toggle bounds
