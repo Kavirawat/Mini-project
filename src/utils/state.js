@@ -171,3 +171,4 @@
 // patch 1373 (2025-04-29 15:17): feat(state): persist user theme preference in localStorage
 // patch 1374 (2025-04-29 16:06): feat(state): persist user theme preference in localStorage
 // patch 1377 (2025-04-29 18:05): refactor(state): simplify filter and search query helpers
+// patch 1378 (2025-04-29 18:26): fix(state): guard against malformed cached JSON payloads
