@@ -176,3 +176,4 @@
 // patch 1394 (2025-05-01 12:32): feat(ui): add responsive multi-column card grid layout
 // patch 1395 (2025-05-01 12:53): feat(ui): add responsive multi-column card grid layout
 // patch 1396 (2025-05-01 13:13): feat(ui): add responsive multi-column card grid layout
+// patch 1397 (2025-05-01 14:45): test(ui): cover empty and error state fallbacks
