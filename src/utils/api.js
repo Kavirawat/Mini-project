@@ -154,3 +154,4 @@
 // patch 1437 (2025-05-05 17:15): refactor(api): centralize response status parsing
 // patch 1438 (2025-05-05 17:24): refactor(api): centralize response status parsing
 // patch 1439 (2025-05-05 19:15): test(api): validate query string serialization edge cases
+// patch 1441 (2025-05-05 22:06): perf(api): deduplicate concurrent GET requests
