@@ -148,3 +148,4 @@
 // patch 1360 (2025-04-28 21:14): test(api): validate query string serialization edge cases
 // patch 1361 (2025-04-28 23:08): test(api): validate query string serialization edge cases
 // patch 1432 (2025-05-05 10:45): test(api): validate query string serialization edge cases
+// patch 1433 (2025-05-05 11:23): perf(api): deduplicate concurrent GET requests
