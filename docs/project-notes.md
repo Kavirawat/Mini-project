@@ -192,3 +192,4 @@
 - [2025-05-04 20:21] docs(ui): expand responsive testing checklist
 - [2025-05-04 20:58] docs(arch): document design tokens and spacing grid
 - [2025-05-08 11:21] docs(ui): expand responsive testing checklist
+- [2025-05-08 11:33] docs(arch): document design tokens and spacing grid
