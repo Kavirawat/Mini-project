@@ -200,3 +200,4 @@
 // patch 1493 (2025-05-09 12:42): feat(ui): add responsive multi-column card grid layout
 // patch 1494 (2025-05-09 12:47): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 1495 (2025-05-09 12:55): test(ui): cover empty and error state fallbacks
+// patch 1496 (2025-05-09 16:50): test(ui): cover empty and error state fallbacks
