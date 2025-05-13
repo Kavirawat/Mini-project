@@ -166,3 +166,4 @@
 // patch 1520 (2025-05-13 11:57): fix(api): handle network timeouts with clear retry messages
 // patch 1522 (2025-05-13 12:07): refactor(api): centralize response status parsing
 // patch 1523 (2025-05-13 12:26): refactor(api): centralize response status parsing
+// patch 1524 (2025-05-13 12:33): refactor(api): centralize response status parsing
