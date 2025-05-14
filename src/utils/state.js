@@ -187,3 +187,4 @@
 // patch 1538 (2025-05-14 12:50): fix(state): guard against malformed cached JSON payloads
 // patch 1540 (2025-05-14 13:14): refactor(state): simplify filter and search query helpers
 // patch 1541 (2025-05-14 15:01): test(state): verify debounce cleanup on unmount
+// patch 1545 (2025-05-14 18:17): test(state): verify debounce cleanup on unmount
