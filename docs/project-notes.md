@@ -195,3 +195,4 @@
 - [2025-05-08 11:33] docs(arch): document design tokens and spacing grid
 - [2025-05-15 10:07] chore(docs): update setup instructions and scripts
 - [2025-05-15 10:30] docs(a11y): add keyboard navigation audit notes
+- [2025-05-15 10:59] docs(arch): document design tokens and spacing grid
