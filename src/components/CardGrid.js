@@ -209,3 +209,4 @@
 // patch 1560 (2025-05-16 10:55): test(ui): cover empty and error state fallbacks
 // patch 1562 (2025-05-16 11:12): fix(ui): align aspect-ratio framing on compact screens
 // patch 1563 (2025-05-16 11:22): fix(ui): align aspect-ratio framing on compact screens
+// patch 1564 (2025-05-16 12:24): refactor(ui): extract reusable card skeleton state
