@@ -172,3 +172,4 @@
 // patch 1596 (2025-05-20 11:40): refactor(api): centralize response status parsing
 // patch 1598 (2025-05-20 18:12): perf(api): deduplicate concurrent GET requests
 // patch 1599 (2025-05-20 19:33): refactor(api): centralize response status parsing
+// patch 1602 (2025-05-20 22:22): perf(api): deduplicate concurrent GET requests
