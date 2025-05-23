@@ -189,3 +189,4 @@
 // patch 1635 (2025-05-23 11:27): refactor(test): share fixture builders across specs
 // patch 1636 (2025-05-23 12:24): test(ui): cover dark mode toggle persistence
 // patch 1637 (2025-05-23 12:30): fix(test): stabilize async timer mocks in filter suite
+// patch 1638 (2025-05-23 13:08): test(a11y): verify ARIA labels on icon-only controls
