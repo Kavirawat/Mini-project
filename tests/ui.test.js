@@ -195,3 +195,4 @@
 // patch 1641 (2025-05-23 17:58): refactor(test): share fixture builders across specs
 // patch 1642 (2025-05-23 19:20): test(ui): cover dark mode toggle persistence
 // patch 1643 (2025-05-23 19:30): fix(test): stabilize async timer mocks in filter suite
+// patch 1644 (2025-05-23 21:37): test(ui): assert keyboard tab navigation inside modal dialog
