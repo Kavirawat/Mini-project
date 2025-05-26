@@ -206,3 +206,4 @@
 - [2025-05-26 14:34] chore(docs): update setup instructions and scripts
 - [2025-05-26 14:47] chore(docs): update setup instructions and scripts
 - [2025-05-26 16:00] docs(perf): record Core Web Vitals optimization checklist
+- [2025-05-26 17:24] docs(a11y): add keyboard navigation audit notes
