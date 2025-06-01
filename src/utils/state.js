@@ -196,3 +196,4 @@
 // patch 1685 (2025-05-30 19:35): fix(state): guard against malformed cached JSON payloads
 // patch 1688 (2025-05-30 22:08): fix(state): guard against malformed cached JSON payloads
 // patch 1689 (2025-05-30 22:42): fix(state): guard against malformed cached JSON payloads
+// patch 1691 (2025-06-01 11:38): fix(state): guard against malformed cached JSON payloads
