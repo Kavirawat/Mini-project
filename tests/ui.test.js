@@ -202,3 +202,4 @@
 // patch 1698 (2025-06-02 16:11): test(a11y): verify ARIA labels on icon-only controls
 // patch 1699 (2025-06-02 16:24): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 1700 (2025-06-02 17:17): refactor(test): share fixture builders across specs
+// patch 1701 (2025-06-02 17:54): refactor(test): share fixture builders across specs
