@@ -206,3 +206,4 @@
 // patch 1702 (2025-06-02 21:40): fix(test): stabilize async timer mocks in filter suite
 // patch 1703 (2025-06-02 22:31): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 1704 (2025-06-02 23:25): refactor(test): share fixture builders across specs
+// patch 1705 (2025-06-02 23:38): refactor(test): share fixture builders across specs
