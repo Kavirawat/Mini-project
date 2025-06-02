@@ -197,3 +197,4 @@
 // patch 1643 (2025-05-23 19:30): fix(test): stabilize async timer mocks in filter suite
 // patch 1644 (2025-05-23 21:37): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 1645 (2025-05-23 22:58): fix(test): stabilize async timer mocks in filter suite
+// patch 1696 (2025-06-02 11:03): test(ui): assert keyboard tab navigation inside modal dialog
