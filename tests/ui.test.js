@@ -199,3 +199,4 @@
 // patch 1645 (2025-05-23 22:58): fix(test): stabilize async timer mocks in filter suite
 // patch 1696 (2025-06-02 11:03): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 1697 (2025-06-02 12:34): test(ui): cover dark mode toggle persistence
+// patch 1698 (2025-06-02 16:11): test(a11y): verify ARIA labels on icon-only controls
