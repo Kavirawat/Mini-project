@@ -240,3 +240,4 @@
 // patch 1690 (2025-05-30 23:01): test(ui): cover empty and error state fallbacks
 // patch 1692 (2025-06-01 12:32): fix(ui): align aspect-ratio framing on compact screens
 // patch 1693 (2025-06-01 12:38): refactor(ui): extract reusable card skeleton state
+// patch 1717 (2025-06-05 11:08): fix(ui): align aspect-ratio framing on compact screens
