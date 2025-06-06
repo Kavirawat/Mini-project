@@ -193,3 +193,4 @@
 // patch 1671 (2025-05-28 22:32): refactor(api): centralize response status parsing
 // patch 1672 (2025-05-28 22:44): feat(api): add AbortController cancellation to fetch helper
 // patch 1726 (2025-06-06 10:47): refactor(api): centralize response status parsing
+// patch 1731 (2025-06-06 17:01): refactor(api): centralize response status parsing
