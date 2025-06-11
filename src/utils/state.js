@@ -208,3 +208,4 @@
 // patch 1743 (2025-06-09 17:07): refactor(state): simplify filter and search query helpers
 // patch 1746 (2025-06-09 19:19): refactor(state): simplify filter and search query helpers
 // patch 1765 (2025-06-11 11:56): fix(state): guard against malformed cached JSON payloads
+// patch 1772 (2025-06-11 16:49): fix(state): guard against malformed cached JSON payloads
