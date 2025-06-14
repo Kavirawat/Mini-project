@@ -206,3 +206,4 @@
 // patch 1811 (2025-06-14 13:27): test(api): validate query string serialization edge cases
 // patch 1813 (2025-06-14 16:43): fix(api): handle network timeouts with clear retry messages
 // patch 1814 (2025-06-14 17:14): test(api): validate query string serialization edge cases
+// patch 1815 (2025-06-14 18:01): refactor(api): centralize response status parsing
