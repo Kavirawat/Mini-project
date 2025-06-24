@@ -250,3 +250,4 @@
 - [2025-06-24 15:51] docs(ui): expand responsive testing checklist
 - [2025-06-24 16:14] docs(perf): record Core Web Vitals optimization checklist
 - [2025-06-24 16:18] docs(perf): record Core Web Vitals optimization checklist
+- [2025-06-24 16:53] docs(arch): document design tokens and spacing grid
