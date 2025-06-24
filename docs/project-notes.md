@@ -244,3 +244,4 @@
 - [2025-06-21 22:25] docs(arch): document design tokens and spacing grid
 - [2025-06-23 11:23] chore(docs): update setup instructions and scripts
 - [2025-06-23 16:54] docs(arch): document design tokens and spacing grid
+- [2025-06-24 10:25] chore(docs): update setup instructions and scripts
