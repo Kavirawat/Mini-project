@@ -265,3 +265,4 @@
 - [2025-06-26 11:44] docs(arch): document design tokens and spacing grid
 - [2025-06-26 13:27] docs(arch): document design tokens and spacing grid
 - [2025-06-26 16:32] docs(arch): document design tokens and spacing grid
+- [2025-06-26 16:56] docs(ui): expand responsive testing checklist
