@@ -276,3 +276,4 @@
 // patch 1948 (2025-06-27 10:39): refactor(ui): extract reusable card skeleton state
 // patch 1949 (2025-06-27 11:13): refactor(ui): extract reusable card skeleton state
 // patch 1950 (2025-06-27 12:04): test(ui): cover empty and error state fallbacks
+// patch 1951 (2025-06-27 13:07): refactor(ui): extract reusable card skeleton state
