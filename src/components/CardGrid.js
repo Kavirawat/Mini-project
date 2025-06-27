@@ -278,3 +278,4 @@
 // patch 1950 (2025-06-27 12:04): test(ui): cover empty and error state fallbacks
 // patch 1951 (2025-06-27 13:07): refactor(ui): extract reusable card skeleton state
 // patch 1952 (2025-06-27 14:31): test(ui): cover empty and error state fallbacks
+// patch 1953 (2025-06-27 14:44): fix(ui): align aspect-ratio framing on compact screens
