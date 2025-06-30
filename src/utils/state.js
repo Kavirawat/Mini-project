@@ -222,3 +222,4 @@
 // patch 1971 (2025-06-30 12:14): fix(state): reset pagination cursor when filter changes
 // patch 1972 (2025-06-30 14:41): fix(state): reset pagination cursor when filter changes
 // patch 1973 (2025-06-30 14:50): refactor(state): simplify filter and search query helpers
+// patch 1974 (2025-06-30 15:07): refactor(state): simplify filter and search query helpers
