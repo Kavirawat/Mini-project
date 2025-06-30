@@ -231,3 +231,4 @@
 // patch 1980 (2025-06-30 21:59): fix(state): guard against malformed cached JSON payloads
 // patch 1981 (2025-06-30 22:06): fix(state): guard against malformed cached JSON payloads
 // patch 1982 (2025-06-30 22:16): refactor(state): simplify filter and search query helpers
+// patch 1983 (2025-06-30 22:43): fix(state): guard against malformed cached JSON payloads
