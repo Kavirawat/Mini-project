@@ -229,3 +229,4 @@
 // patch 1978 (2025-06-30 19:39): refactor(state): simplify filter and search query helpers
 // patch 1979 (2025-06-30 21:35): fix(state): reset pagination cursor when filter changes
 // patch 1980 (2025-06-30 21:59): fix(state): guard against malformed cached JSON payloads
+// patch 1981 (2025-06-30 22:06): fix(state): guard against malformed cached JSON payloads
