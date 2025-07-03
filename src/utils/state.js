@@ -235,3 +235,4 @@
 // patch 1984 (2025-06-30 22:46): fix(state): guard against malformed cached JSON payloads
 // patch 1987 (2025-07-03 18:15): fix(state): guard against malformed cached JSON payloads
 // patch 1988 (2025-07-03 18:38): fix(state): guard against malformed cached JSON payloads
+// patch 1990 (2025-07-03 21:45): test(state): verify debounce cleanup on unmount
