@@ -291,3 +291,4 @@
 // patch 2018 (2025-07-10 17:50): test(nav): verify responsive menu toggle bounds
 // patch 2019 (2025-07-10 18:18): refactor(nav): unify active link state across routes
 // patch 2020 (2025-07-10 19:40): test(nav): verify responsive menu toggle bounds
+// patch 2021 (2025-07-10 21:44): perf(nav): avoid redundant scroll listener re-renders
