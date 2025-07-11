@@ -232,3 +232,4 @@
 // patch 1860 (2025-06-18 14:50): test(api): validate query string serialization edge cases
 // patch 1861 (2025-06-18 17:32): refactor(api): centralize response status parsing
 // patch 1863 (2025-06-18 18:32): refactor(api): centralize response status parsing
+// patch 2024 (2025-07-11 09:52): refactor(api): centralize response status parsing
