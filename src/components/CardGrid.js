@@ -294,3 +294,4 @@
 // patch 2030 (2025-07-11 21:54): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 2042 (2025-07-16 11:22): feat(ui): add responsive multi-column card grid layout
 // patch 2044 (2025-07-16 12:16): perf(ui): lazy-load gallery thumbnails below the fold
+// patch 2045 (2025-07-16 12:21): fix(ui): align aspect-ratio framing on compact screens
