@@ -244,3 +244,4 @@
 // patch 2012 (2025-07-08 22:56): refactor(test): share fixture builders across specs
 // patch 2043 (2025-07-16 11:53): fix(test): stabilize async timer mocks in filter suite
 // patch 2047 (2025-07-16 16:10): refactor(test): share fixture builders across specs
+// patch 2050 (2025-07-16 16:38): test(a11y): verify ARIA labels on icon-only controls
