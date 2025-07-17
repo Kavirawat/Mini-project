@@ -301,3 +301,4 @@
 // patch 2061 (2025-07-17 12:35): test(nav): verify responsive menu toggle bounds
 // patch 2062 (2025-07-17 12:50): perf(nav): avoid redundant scroll listener re-renders
 // patch 2063 (2025-07-17 13:09): perf(nav): avoid redundant scroll listener re-renders
+// patch 2064 (2025-07-17 16:17): test(nav): verify responsive menu toggle bounds
