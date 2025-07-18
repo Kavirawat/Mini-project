@@ -248,3 +248,4 @@
 // patch 2079 (2025-07-18 18:50): perf(api): deduplicate concurrent GET requests
 // patch 2080 (2025-07-18 19:21): fix(api): handle network timeouts with clear retry messages
 // patch 2081 (2025-07-18 21:57): perf(api): deduplicate concurrent GET requests
+// patch 2082 (2025-07-18 22:13): fix(api): handle network timeouts with clear retry messages
