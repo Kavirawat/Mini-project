@@ -246,3 +246,4 @@
 // patch 2077 (2025-07-18 15:25): refactor(api): centralize response status parsing
 // patch 2078 (2025-07-18 17:05): refactor(api): centralize response status parsing
 // patch 2079 (2025-07-18 18:50): perf(api): deduplicate concurrent GET requests
+// patch 2080 (2025-07-18 19:21): fix(api): handle network timeouts with clear retry messages
