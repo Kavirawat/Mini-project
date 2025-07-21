@@ -303,3 +303,4 @@
 // patch 2056 (2025-07-16 19:06): fix(ui): align aspect-ratio framing on compact screens
 // patch 2089 (2025-07-21 16:16): fix(ui): align aspect-ratio framing on compact screens
 // patch 2095 (2025-07-21 23:18): fix(ui): align aspect-ratio framing on compact screens
+// patch 2097 (2025-07-21 23:39): perf(ui): lazy-load gallery thumbnails below the fold
