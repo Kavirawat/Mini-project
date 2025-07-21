@@ -243,3 +243,4 @@
 // patch 2038 (2025-07-14 22:17): fix(state): guard against malformed cached JSON payloads
 // patch 2040 (2025-07-14 23:25): fix(state): reset pagination cursor when filter changes
 // patch 2087 (2025-07-21 10:17): feat(state): persist user theme preference in localStorage
+// patch 2090 (2025-07-21 16:58): test(state): verify debounce cleanup on unmount
