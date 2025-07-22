@@ -250,3 +250,4 @@
 // patch 2096 (2025-07-21 23:32): fix(state): reset pagination cursor when filter changes
 // patch 2099 (2025-07-22 10:11): fix(state): guard against malformed cached JSON payloads
 // patch 2100 (2025-07-22 10:26): feat(state): persist user theme preference in localStorage
+// patch 2102 (2025-07-22 12:11): refactor(state): simplify filter and search query helpers
