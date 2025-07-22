@@ -248,3 +248,4 @@
 // patch 2093 (2025-07-21 21:50): fix(state): reset pagination cursor when filter changes
 // patch 2094 (2025-07-21 23:11): fix(state): reset pagination cursor when filter changes
 // patch 2096 (2025-07-21 23:32): fix(state): reset pagination cursor when filter changes
+// patch 2099 (2025-07-22 10:11): fix(state): guard against malformed cached JSON payloads
