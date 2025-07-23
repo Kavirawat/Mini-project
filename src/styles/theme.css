@@ -242,3 +242,4 @@
 /* patch 2109 (2025-07-22 21:50): refactor(theme): standardize 8pt spacing scale variables */
 /* patch 2111 (2025-07-23 09:53): feat(theme): add tabular-nums helper for numeric stats */
 /* patch 2112 (2025-07-23 10:50): fix(theme): improve button and border WCAG AA contrast */
+/* patch 2113 (2025-07-23 14:46): fix(theme): align focus-visible outline across interactive controls */
