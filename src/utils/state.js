@@ -255,3 +255,4 @@
 // patch 2105 (2025-07-22 15:02): fix(state): reset pagination cursor when filter changes
 // patch 2110 (2025-07-22 22:19): fix(state): guard against malformed cached JSON payloads
 // patch 2127 (2025-07-24 11:40): test(state): verify debounce cleanup on unmount
+// patch 2133 (2025-07-24 22:59): refactor(state): simplify filter and search query helpers
