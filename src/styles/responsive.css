@@ -242,3 +242,4 @@
 /* patch 2156 (2025-07-26 16:55): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 2160 (2025-07-28 10:30): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 2162 (2025-07-28 10:57): fix(layout): prevent horizontal overflow at 320px viewport */
+/* patch 2166 (2025-07-28 11:58): refactor(layout): simplify tablet and mobile media queries */
