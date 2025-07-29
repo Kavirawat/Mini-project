@@ -268,3 +268,4 @@
 - [2025-06-26 16:56] docs(ui): expand responsive testing checklist
 - [2025-06-26 18:11] docs(ui): expand responsive testing checklist
 - [2025-06-26 19:15] chore(docs): update setup instructions and scripts
+- [2025-07-29 10:44] docs(arch): document design tokens and spacing grid
