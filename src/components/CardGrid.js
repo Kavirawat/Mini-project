@@ -320,3 +320,4 @@
 // patch 2188 (2025-07-30 15:51): test(ui): cover empty and error state fallbacks
 // patch 2189 (2025-07-30 15:57): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 2190 (2025-07-30 16:01): refactor(ui): extract reusable card skeleton state
+// patch 2191 (2025-07-30 19:10): test(ui): cover empty and error state fallbacks
