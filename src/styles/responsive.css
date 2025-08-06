@@ -256,3 +256,4 @@
 /* patch 2206 (2025-08-06 17:53): feat(layout): add fluid clamp typography scale */
 /* patch 2207 (2025-08-06 19:34): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 2208 (2025-08-06 21:06): fix(layout): prevent horizontal overflow at 320px viewport */
+/* patch 2209 (2025-08-06 21:26): perf(layout): remove unused animation keyframes */
