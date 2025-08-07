@@ -258,3 +258,4 @@
 // patch 2218 (2025-08-07 17:08): test(a11y): verify ARIA labels on icon-only controls
 // patch 2219 (2025-08-07 17:31): fix(test): stabilize async timer mocks in filter suite
 // patch 2220 (2025-08-07 18:45): test(ui): cover dark mode toggle persistence
+// patch 2222 (2025-08-07 18:51): refactor(test): share fixture builders across specs
