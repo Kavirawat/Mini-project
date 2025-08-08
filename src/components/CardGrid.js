@@ -327,3 +327,4 @@
 // patch 2232 (2025-08-08 15:26): refactor(ui): extract reusable card skeleton state
 // patch 2234 (2025-08-08 17:20): test(ui): cover empty and error state fallbacks
 // patch 2235 (2025-08-08 21:36): refactor(ui): extract reusable card skeleton state
+// patch 2236 (2025-08-08 22:00): fix(ui): align aspect-ratio framing on compact screens
