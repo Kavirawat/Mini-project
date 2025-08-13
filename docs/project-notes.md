@@ -289,3 +289,4 @@
 - [2025-08-07 19:16] docs(ui): expand responsive testing checklist
 - [2025-08-13 12:56] docs(ui): expand responsive testing checklist
 - [2025-08-13 17:21] chore(docs): update setup instructions and scripts
+- [2025-08-13 21:32] docs(ui): expand responsive testing checklist
