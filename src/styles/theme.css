@@ -264,3 +264,4 @@
 /* patch 2270 (2025-08-14 11:04): refactor(theme): standardize 8pt spacing scale variables */
 /* patch 2271 (2025-08-14 12:23): fix(theme): align focus-visible outline across interactive controls */
 /* patch 2272 (2025-08-14 13:06): feat(theme): add light and dark semantic color tokens */
+/* patch 2273 (2025-08-14 13:09): fix(theme): improve button and border WCAG AA contrast */
