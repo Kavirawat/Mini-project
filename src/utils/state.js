@@ -260,3 +260,4 @@
 // patch 2312 (2025-08-18 12:54): refactor(state): simplify filter and search query helpers
 // patch 2313 (2025-08-18 13:00): refactor(state): simplify filter and search query helpers
 // patch 2314 (2025-08-18 13:15): feat(state): persist user theme preference in localStorage
+// patch 2315 (2025-08-18 16:08): test(state): verify debounce cleanup on unmount
