@@ -295,3 +295,4 @@
 - [2025-08-16 19:51] chore(docs): update setup instructions and scripts
 - [2025-08-20 10:43] chore(docs): update setup instructions and scripts
 - [2025-08-20 11:20] chore(docs): update setup instructions and scripts
+- [2025-08-20 12:38] chore(docs): update setup instructions and scripts
