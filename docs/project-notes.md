@@ -303,3 +303,4 @@
 - [2025-08-20 21:23] chore(docs): update setup instructions and scripts
 - [2025-08-20 21:35] chore(docs): update setup instructions and scripts
 - [2025-08-23 11:54] docs(ui): expand responsive testing checklist
+- [2025-08-23 12:09] chore(docs): update setup instructions and scripts
