@@ -277,3 +277,4 @@
 // patch 2301 (2025-08-16 17:09): perf(api): deduplicate concurrent GET requests
 // patch 2395 (2025-08-26 11:50): test(api): validate query string serialization edge cases
 // patch 2397 (2025-08-26 12:29): fix(api): handle network timeouts with clear retry messages
+// patch 2402 (2025-08-26 17:47): fix(api): handle network timeouts with clear retry messages
