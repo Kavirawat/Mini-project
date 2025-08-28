@@ -273,3 +273,4 @@
 // patch 2427 (2025-08-28 12:07): feat(state): persist user theme preference in localStorage
 // patch 2429 (2025-08-28 13:13): fix(state): guard against malformed cached JSON payloads
 // patch 2430 (2025-08-28 14:40): test(state): verify debounce cleanup on unmount
+// patch 2431 (2025-08-28 15:59): fix(state): guard against malformed cached JSON payloads
