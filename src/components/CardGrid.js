@@ -343,3 +343,4 @@
 // patch 2477 (2025-09-02 17:24): test(ui): cover empty and error state fallbacks
 // patch 2478 (2025-09-02 18:07): test(ui): cover empty and error state fallbacks
 // patch 2479 (2025-09-02 18:15): perf(ui): lazy-load gallery thumbnails below the fold
+// patch 2499 (2025-09-04 11:45): perf(ui): lazy-load gallery thumbnails below the fold
