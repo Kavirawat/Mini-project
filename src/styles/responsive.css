@@ -288,3 +288,4 @@
 /* patch 2536 (2025-09-09 10:41): perf(layout): remove unused animation keyframes */
 /* patch 2537 (2025-09-09 11:07): feat(layout): add fluid clamp typography scale */
 /* patch 2538 (2025-09-09 11:41): perf(layout): remove unused animation keyframes */
+/* patch 2539 (2025-09-09 12:02): fix(layout): preserve safe-area bottom padding on mobile */
