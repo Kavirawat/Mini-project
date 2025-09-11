@@ -283,3 +283,4 @@
 // patch 2511 (2025-09-04 21:34): test(state): verify debounce cleanup on unmount
 // patch 2564 (2025-09-11 10:35): feat(state): persist user theme preference in localStorage
 // patch 2566 (2025-09-11 15:12): test(state): verify debounce cleanup on unmount
+// patch 2567 (2025-09-11 16:39): refactor(state): simplify filter and search query helpers
