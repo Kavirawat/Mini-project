@@ -284,3 +284,4 @@
 // patch 2408 (2025-08-26 22:51): test(api): validate query string serialization edge cases
 // patch 2618 (2025-09-17 11:50): feat(api): add AbortController cancellation to fetch helper
 // patch 2619 (2025-09-17 12:22): feat(api): add AbortController cancellation to fetch helper
+// patch 2621 (2025-09-17 15:35): test(api): validate query string serialization edge cases
