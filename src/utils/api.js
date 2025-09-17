@@ -289,3 +289,4 @@
 // patch 2623 (2025-09-17 17:24): fix(api): handle network timeouts with clear retry messages
 // patch 2624 (2025-09-17 17:31): perf(api): deduplicate concurrent GET requests
 // patch 2627 (2025-09-17 21:02): fix(api): handle network timeouts with clear retry messages
+// patch 2628 (2025-09-17 21:35): fix(api): handle network timeouts with clear retry messages
