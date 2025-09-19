@@ -310,3 +310,4 @@
 // patch 2602 (2025-09-15 23:04): test(ui): cover dark mode toggle persistence
 // patch 2603 (2025-09-15 23:40): test(ui): cover dark mode toggle persistence
 // patch 2651 (2025-09-19 17:18): test(ui): cover dark mode toggle persistence
+// patch 2653 (2025-09-19 21:35): refactor(test): share fixture builders across specs
