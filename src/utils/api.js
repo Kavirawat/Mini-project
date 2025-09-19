@@ -294,3 +294,4 @@
 // patch 2648 (2025-09-19 10:15): perf(api): deduplicate concurrent GET requests
 // patch 2650 (2025-09-19 16:17): test(api): validate query string serialization edge cases
 // patch 2655 (2025-09-19 22:00): refactor(api): centralize response status parsing
+// patch 2656 (2025-09-19 22:54): refactor(api): centralize response status parsing
