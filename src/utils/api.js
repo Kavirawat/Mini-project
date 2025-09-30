@@ -316,3 +316,4 @@
 // patch 2696 (2025-09-27 13:15): test(api): validate query string serialization edge cases
 // patch 2699 (2025-09-27 20:48): refactor(api): centralize response status parsing
 // patch 2700 (2025-09-27 21:52): feat(api): add AbortController cancellation to fetch helper
+// patch 2716 (2025-09-30 11:18): refactor(api): centralize response status parsing
