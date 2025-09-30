@@ -319,3 +319,4 @@
 // patch 2716 (2025-09-30 11:18): refactor(api): centralize response status parsing
 // patch 2717 (2025-09-30 11:23): fix(api): handle network timeouts with clear retry messages
 // patch 2719 (2025-09-30 13:13): refactor(api): centralize response status parsing
+// patch 2723 (2025-09-30 18:34): fix(api): handle network timeouts with clear retry messages
