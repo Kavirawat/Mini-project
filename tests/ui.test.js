@@ -325,3 +325,4 @@
 // patch 2734 (2025-10-01 10:08): test(ui): cover dark mode toggle persistence
 // patch 2741 (2025-10-01 12:38): test(a11y): verify ARIA labels on icon-only controls
 // patch 2745 (2025-10-01 17:30): fix(test): stabilize async timer mocks in filter suite
+// patch 2750 (2025-10-01 22:18): fix(test): stabilize async timer mocks in filter suite
