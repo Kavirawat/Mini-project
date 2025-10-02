@@ -326,3 +326,4 @@
 // patch 2755 (2025-10-02 09:59): refactor(api): centralize response status parsing
 // patch 2756 (2025-10-02 10:06): fix(api): handle network timeouts with clear retry messages
 // patch 2757 (2025-10-02 12:12): fix(api): handle network timeouts with clear retry messages
+// patch 2758 (2025-10-02 12:34): perf(api): deduplicate concurrent GET requests
