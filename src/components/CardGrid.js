@@ -382,3 +382,4 @@
 // patch 2819 (2025-10-07 17:33): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 2820 (2025-10-07 18:51): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 2821 (2025-10-07 21:05): refactor(ui): extract reusable card skeleton state
+// patch 2822 (2025-10-07 21:19): refactor(ui): extract reusable card skeleton state
