@@ -384,3 +384,4 @@
 // patch 2821 (2025-10-07 21:05): refactor(ui): extract reusable card skeleton state
 // patch 2822 (2025-10-07 21:19): refactor(ui): extract reusable card skeleton state
 // patch 2823 (2025-10-07 21:56): refactor(ui): extract reusable card skeleton state
+// patch 2824 (2025-10-07 22:57): refactor(ui): extract reusable card skeleton state
