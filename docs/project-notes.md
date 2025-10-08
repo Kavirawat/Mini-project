@@ -369,3 +369,4 @@
 - [2025-10-08 10:34] docs(perf): record Core Web Vitals optimization checklist
 - [2025-10-08 11:40] docs(perf): record Core Web Vitals optimization checklist
 - [2025-10-08 12:37] docs(a11y): add keyboard navigation audit notes
+- [2025-10-08 16:30] chore(docs): update setup instructions and scripts
