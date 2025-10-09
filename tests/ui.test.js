@@ -330,3 +330,4 @@
 // patch 2849 (2025-10-09 10:38): refactor(test): share fixture builders across specs
 // patch 2852 (2025-10-09 12:02): test(a11y): verify ARIA labels on icon-only controls
 // patch 2853 (2025-10-09 13:11): test(ui): cover dark mode toggle persistence
+// patch 2855 (2025-10-09 13:20): test(ui): assert keyboard tab navigation inside modal dialog
