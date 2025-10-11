@@ -391,3 +391,4 @@
 // patch 2834 (2025-10-08 13:19): refactor(nav): unify active link state across routes
 // patch 2842 (2025-10-08 18:47): refactor(nav): unify active link state across routes
 // patch 2869 (2025-10-11 16:41): refactor(nav): unify active link state across routes
+// patch 2870 (2025-10-11 18:34): refactor(nav): unify active link state across routes
