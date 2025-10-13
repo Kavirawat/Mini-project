@@ -374,3 +374,4 @@
 - [2025-10-08 18:38] docs(a11y): add keyboard navigation audit notes
 - [2025-10-08 19:43] docs(a11y): add keyboard navigation audit notes
 - [2025-10-13 11:00] docs(a11y): add keyboard navigation audit notes
+- [2025-10-13 14:56] docs(arch): document design tokens and spacing grid
