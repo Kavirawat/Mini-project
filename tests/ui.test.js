@@ -341,3 +341,4 @@
 // patch 2884 (2025-10-14 09:56): fix(test): stabilize async timer mocks in filter suite
 // patch 2885 (2025-10-14 10:08): fix(test): stabilize async timer mocks in filter suite
 // patch 2887 (2025-10-14 11:26): refactor(test): share fixture builders across specs
+// patch 2889 (2025-10-14 13:24): fix(test): stabilize async timer mocks in filter suite
