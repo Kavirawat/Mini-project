@@ -384,3 +384,4 @@
 - [2025-10-16 12:09] docs(arch): document design tokens and spacing grid
 - [2025-10-16 12:23] docs(arch): document design tokens and spacing grid
 - [2025-10-16 22:35] docs(a11y): add keyboard navigation audit notes
+- [2025-10-16 23:21] docs(a11y): add keyboard navigation audit notes
