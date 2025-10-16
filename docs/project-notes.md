@@ -382,3 +382,4 @@
 - [2025-10-14 16:29] chore(docs): update setup instructions and scripts
 - [2025-10-14 18:01] docs(perf): record Core Web Vitals optimization checklist
 - [2025-10-16 12:09] docs(arch): document design tokens and spacing grid
+- [2025-10-16 12:23] docs(arch): document design tokens and spacing grid
