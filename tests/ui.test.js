@@ -347,3 +347,4 @@
 // patch 2894 (2025-10-14 19:04): fix(test): stabilize async timer mocks in filter suite
 // patch 2895 (2025-10-16 10:21): test(ui): cover dark mode toggle persistence
 // patch 2896 (2025-10-16 11:52): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 2900 (2025-10-16 12:31): refactor(test): share fixture builders across specs
