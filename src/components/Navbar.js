@@ -403,3 +403,4 @@
 // patch 2901 (2025-10-16 16:01): fix(nav): stabilize mobile drawer close on Escape key
 // patch 2902 (2025-10-16 16:10): fix(nav): stabilize mobile drawer close on Escape key
 // patch 2905 (2025-10-16 23:30): refactor(nav): unify active link state across routes
+// patch 2921 (2025-10-21 10:25): refactor(nav): unify active link state across routes
