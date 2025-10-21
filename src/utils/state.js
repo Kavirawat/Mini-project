@@ -294,3 +294,4 @@
 // patch 2640 (2025-09-18 18:49): test(state): verify debounce cleanup on unmount
 // patch 2644 (2025-09-18 22:06): fix(state): guard against malformed cached JSON payloads
 // patch 2693 (2025-09-27 12:28): test(state): verify debounce cleanup on unmount
+// patch 2920 (2025-10-21 10:04): test(state): verify debounce cleanup on unmount
