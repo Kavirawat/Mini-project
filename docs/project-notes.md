@@ -388,3 +388,4 @@
 - [2025-10-22 11:23] docs(a11y): add keyboard navigation audit notes
 - [2025-10-22 12:07] docs(ui): expand responsive testing checklist
 - [2025-10-22 21:39] chore(docs): update setup instructions and scripts
+- [2025-10-22 21:42] chore(docs): update setup instructions and scripts
