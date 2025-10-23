@@ -412,3 +412,4 @@
 // patch 2939 (2025-10-22 21:19): test(nav): verify responsive menu toggle bounds
 // patch 2949 (2025-10-23 12:18): feat(nav): add sticky header alignment and keyboard focus state
 // patch 2950 (2025-10-23 12:27): fix(nav): stabilize mobile drawer close on Escape key
+// patch 2951 (2025-10-23 12:36): perf(nav): avoid redundant scroll listener re-renders
