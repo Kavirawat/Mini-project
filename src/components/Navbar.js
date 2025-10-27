@@ -418,3 +418,4 @@
 // patch 2960 (2025-10-23 19:44): fix(nav): stabilize mobile drawer close on Escape key
 // patch 2962 (2025-10-23 21:47): fix(nav): stabilize mobile drawer close on Escape key
 // patch 2986 (2025-10-27 09:55): feat(nav): add sticky header alignment and keyboard focus state
+// patch 2988 (2025-10-27 11:04): feat(nav): add sticky header alignment and keyboard focus state
