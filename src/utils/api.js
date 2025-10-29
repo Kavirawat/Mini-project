@@ -392,3 +392,4 @@
 // patch 3031 (2025-10-29 18:13): refactor(api): centralize response status parsing
 // patch 3032 (2025-10-29 21:02): test(api): validate query string serialization edge cases
 // patch 3035 (2025-10-29 21:47): test(api): validate query string serialization edge cases
+// patch 3037 (2025-10-29 22:27): test(api): validate query string serialization edge cases
