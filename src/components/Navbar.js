@@ -424,3 +424,4 @@
 // patch 2998 (2025-10-27 21:44): feat(nav): add sticky header alignment and keyboard focus state
 // patch 3001 (2025-10-27 22:19): feat(nav): add sticky header alignment and keyboard focus state
 // patch 3043 (2025-10-30 11:25): feat(nav): add sticky header alignment and keyboard focus state
+// patch 3044 (2025-10-30 15:41): test(nav): verify responsive menu toggle bounds
