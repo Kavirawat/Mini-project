@@ -433,3 +433,4 @@
 // patch 3056 (2025-10-30 23:28): refactor(nav): unify active link state across routes
 // patch 3058 (2025-10-31 09:50): test(nav): verify responsive menu toggle bounds
 // patch 3059 (2025-10-31 10:57): feat(nav): add sticky header alignment and keyboard focus state
+// patch 3060 (2025-10-31 11:01): test(nav): verify responsive menu toggle bounds
