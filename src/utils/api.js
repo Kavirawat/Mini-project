@@ -395,3 +395,4 @@
 // patch 3037 (2025-10-29 22:27): test(api): validate query string serialization edge cases
 // patch 3040 (2025-10-29 23:43): test(api): validate query string serialization edge cases
 // patch 3072 (2025-11-01 11:23): fix(api): handle network timeouts with clear retry messages
+// patch 3073 (2025-11-01 12:18): perf(api): deduplicate concurrent GET requests
