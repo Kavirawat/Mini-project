@@ -309,3 +309,4 @@
 // patch 3054 (2025-10-30 23:14): test(state): verify debounce cleanup on unmount
 // patch 3055 (2025-10-30 23:25): refactor(state): simplify filter and search query helpers
 // patch 3057 (2025-10-30 23:38): feat(state): persist user theme preference in localStorage
+// patch 3080 (2025-11-03 09:49): fix(state): reset pagination cursor when filter changes
