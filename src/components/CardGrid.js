@@ -400,3 +400,4 @@
 // patch 3104 (2025-11-04 19:18): test(ui): cover empty and error state fallbacks
 // patch 3105 (2025-11-04 22:30): feat(ui): add responsive multi-column card grid layout
 // patch 3106 (2025-11-04 22:48): feat(ui): add responsive multi-column card grid layout
+// patch 3107 (2025-11-04 23:29): fix(ui): align aspect-ratio framing on compact screens
