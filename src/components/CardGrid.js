@@ -389,3 +389,4 @@
 // patch 3093 (2025-11-04 09:49): fix(ui): align aspect-ratio framing on compact screens
 // patch 3094 (2025-11-04 10:37): feat(ui): add responsive multi-column card grid layout
 // patch 3095 (2025-11-04 11:31): fix(ui): align aspect-ratio framing on compact screens
+// patch 3096 (2025-11-04 11:49): fix(ui): align aspect-ratio framing on compact screens
