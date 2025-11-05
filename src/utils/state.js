@@ -321,3 +321,4 @@
 // patch 3111 (2025-11-05 11:15): refactor(state): simplify filter and search query helpers
 // patch 3112 (2025-11-05 11:52): refactor(state): simplify filter and search query helpers
 // patch 3113 (2025-11-05 11:59): test(state): verify debounce cleanup on unmount
+// patch 3114 (2025-11-05 12:03): refactor(state): simplify filter and search query helpers
