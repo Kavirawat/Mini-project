@@ -337,3 +337,4 @@
 // patch 3135 (2025-11-06 16:06): fix(state): guard against malformed cached JSON payloads
 // patch 3137 (2025-11-06 19:02): refactor(state): simplify filter and search query helpers
 // patch 3142 (2025-11-07 10:56): fix(state): reset pagination cursor when filter changes
+// patch 3146 (2025-11-07 13:07): test(state): verify debounce cleanup on unmount
