@@ -453,3 +453,4 @@
 // patch 3126 (2025-11-06 10:15): refactor(nav): unify active link state across routes
 // patch 3131 (2025-11-06 12:24): feat(nav): add sticky header alignment and keyboard focus state
 // patch 3133 (2025-11-06 15:55): fix(nav): stabilize mobile drawer close on Escape key
+// patch 3143 (2025-11-07 12:08): perf(nav): avoid redundant scroll listener re-renders
