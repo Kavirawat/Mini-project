@@ -364,3 +364,4 @@
 // patch 3166 (2025-11-10 21:00): fix(test): stabilize async timer mocks in filter suite
 // patch 3167 (2025-11-10 21:19): fix(test): stabilize async timer mocks in filter suite
 // patch 3168 (2025-11-10 22:28): test(ui): cover dark mode toggle persistence
+// patch 3171 (2025-11-10 22:59): fix(test): stabilize async timer mocks in filter suite
