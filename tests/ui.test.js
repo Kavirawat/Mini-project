@@ -360,3 +360,4 @@
 // patch 2946 (2025-10-22 22:54): test(a11y): verify ARIA labels on icon-only controls
 // patch 3155 (2025-11-08 13:50): test(ui): cover dark mode toggle persistence
 // patch 3157 (2025-11-08 17:15): test(ui): cover dark mode toggle persistence
+// patch 3165 (2025-11-10 19:39): test(a11y): verify ARIA labels on icon-only controls
