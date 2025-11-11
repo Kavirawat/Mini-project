@@ -412,3 +412,4 @@
 // patch 3182 (2025-11-11 21:47): fix(api): handle network timeouts with clear retry messages
 // patch 3183 (2025-11-11 21:53): test(api): validate query string serialization edge cases
 // patch 3184 (2025-11-11 22:00): refactor(api): centralize response status parsing
+// patch 3185 (2025-11-11 22:26): perf(api): deduplicate concurrent GET requests
