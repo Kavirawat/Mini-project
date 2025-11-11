@@ -405,3 +405,4 @@
 // patch 3175 (2025-11-11 12:47): fix(api): handle network timeouts with clear retry messages
 // patch 3176 (2025-11-11 13:03): test(api): validate query string serialization edge cases
 // patch 3177 (2025-11-11 16:34): refactor(api): centralize response status parsing
+// patch 3178 (2025-11-11 16:48): test(api): validate query string serialization edge cases
