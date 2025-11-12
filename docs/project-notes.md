@@ -420,3 +420,4 @@
 - [2025-11-07 12:16] chore(docs): update setup instructions and scripts
 - [2025-11-07 12:35] docs(arch): document design tokens and spacing grid
 - [2025-11-12 10:04] docs(ui): expand responsive testing checklist
+- [2025-11-12 10:16] docs(a11y): add keyboard navigation audit notes
