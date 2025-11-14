@@ -456,3 +456,4 @@
 // patch 3143 (2025-11-07 12:08): perf(nav): avoid redundant scroll listener re-renders
 // patch 3149 (2025-11-07 19:03): test(nav): verify responsive menu toggle bounds
 // patch 3207 (2025-11-14 11:23): fix(nav): stabilize mobile drawer close on Escape key
+// patch 3215 (2025-11-14 23:36): test(nav): verify responsive menu toggle bounds
