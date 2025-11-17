@@ -368,3 +368,4 @@
 // patch 3172 (2025-11-10 23:08): test(ui): cover dark mode toggle persistence
 // patch 3216 (2025-11-17 10:21): test(a11y): verify ARIA labels on icon-only controls
 // patch 3218 (2025-11-17 10:44): refactor(test): share fixture builders across specs
+// patch 3219 (2025-11-17 11:12): refactor(test): share fixture builders across specs
