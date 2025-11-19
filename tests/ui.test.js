@@ -382,3 +382,4 @@
 // patch 3261 (2025-11-19 11:25): test(ui): cover dark mode toggle persistence
 // patch 3263 (2025-11-19 11:32): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 3270 (2025-11-19 19:43): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 3271 (2025-11-19 22:04): test(ui): assert keyboard tab navigation inside modal dialog
