@@ -383,3 +383,4 @@
 // patch 3263 (2025-11-19 11:32): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 3270 (2025-11-19 19:43): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 3271 (2025-11-19 22:04): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 3276 (2025-11-20 11:03): test(ui): assert keyboard tab navigation inside modal dialog
