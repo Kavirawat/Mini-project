@@ -402,3 +402,4 @@
 // patch 3303 (2025-11-21 21:34): test(a11y): verify ARIA labels on icon-only controls
 // patch 3304 (2025-11-21 22:17): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 3305 (2025-11-21 22:22): test(ui): cover dark mode toggle persistence
+// patch 3306 (2025-11-21 22:32): test(a11y): verify ARIA labels on icon-only controls
