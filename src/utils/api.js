@@ -428,3 +428,4 @@
 // patch 3253 (2025-11-18 17:01): refactor(api): centralize response status parsing
 // patch 3254 (2025-11-18 17:54): feat(api): add AbortController cancellation to fetch helper
 // patch 3255 (2025-11-18 18:07): feat(api): add AbortController cancellation to fetch helper
+// patch 3309 (2025-11-22 10:49): fix(api): handle network timeouts with clear retry messages
