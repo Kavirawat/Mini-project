@@ -388,3 +388,4 @@
 /* patch 3341 (2025-11-25 10:46): fix(layout): preserve safe-area bottom padding on mobile */
 /* patch 3342 (2025-11-25 10:54): refactor(layout): simplify tablet and mobile media queries */
 /* patch 3344 (2025-11-25 11:53): fix(layout): preserve safe-area bottom padding on mobile */
+/* patch 3345 (2025-11-25 12:20): fix(layout): prevent horizontal overflow at 320px viewport */
