@@ -355,3 +355,4 @@
 // patch 3288 (2025-11-20 19:32): fix(state): guard against malformed cached JSON payloads
 // patch 3290 (2025-11-20 21:33): refactor(state): simplify filter and search query helpers
 // patch 3292 (2025-11-20 23:27): test(state): verify debounce cleanup on unmount
+// patch 3358 (2025-11-26 11:21): fix(state): guard against malformed cached JSON payloads
