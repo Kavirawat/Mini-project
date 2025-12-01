@@ -436,3 +436,4 @@
 /* patch 3400 (2025-12-01 13:12): fix(theme): improve button and border WCAG AA contrast */
 /* patch 3401 (2025-12-01 14:40): feat(theme): add light and dark semantic color tokens */
 /* patch 3402 (2025-12-01 17:00): refactor(theme): standardize 8pt spacing scale variables */
+/* patch 3403 (2025-12-01 17:12): fix(theme): align focus-visible outline across interactive controls */
