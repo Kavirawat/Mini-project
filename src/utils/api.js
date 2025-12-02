@@ -443,3 +443,4 @@
 // patch 3414 (2025-12-02 11:46): fix(api): handle network timeouts with clear retry messages
 // patch 3416 (2025-12-02 11:55): test(api): validate query string serialization edge cases
 // patch 3417 (2025-12-02 12:17): fix(api): handle network timeouts with clear retry messages
+// patch 3420 (2025-12-02 14:36): fix(api): handle network timeouts with clear retry messages
