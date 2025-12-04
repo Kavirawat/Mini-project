@@ -424,3 +424,4 @@
 // patch 3443 (2025-12-04 12:08): test(a11y): verify ARIA labels on icon-only controls
 // patch 3444 (2025-12-04 12:36): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 3445 (2025-12-04 12:40): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 3446 (2025-12-04 14:51): test(ui): assert keyboard tab navigation inside modal dialog
