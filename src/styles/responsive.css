@@ -401,3 +401,4 @@
 /* patch 3438 (2025-12-03 17:36): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 3453 (2025-12-05 10:05): perf(layout): remove unused animation keyframes */
 /* patch 3454 (2025-12-05 11:14): feat(layout): add fluid clamp typography scale */
+/* patch 3459 (2025-12-05 15:54): fix(layout): prevent horizontal overflow at 320px viewport */
