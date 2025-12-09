@@ -374,3 +374,4 @@
 // patch 3470 (2025-12-08 13:30): fix(state): guard against malformed cached JSON payloads
 // patch 3477 (2025-12-09 12:50): refactor(state): simplify filter and search query helpers
 // patch 3481 (2025-12-09 17:52): refactor(state): simplify filter and search query helpers
+// patch 3482 (2025-12-09 18:22): refactor(state): simplify filter and search query helpers
