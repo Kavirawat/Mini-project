@@ -422,3 +422,4 @@
 // patch 3484 (2025-12-10 11:57): refactor(ui): extract reusable card skeleton state
 // patch 3485 (2025-12-10 12:38): fix(ui): align aspect-ratio framing on compact screens
 // patch 3486 (2025-12-10 12:58): test(ui): cover empty and error state fallbacks
+// patch 3487 (2025-12-10 17:10): refactor(ui): extract reusable card skeleton state
