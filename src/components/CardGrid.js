@@ -426,3 +426,4 @@
 // patch 3488 (2025-12-10 21:26): fix(ui): align aspect-ratio framing on compact screens
 // patch 3489 (2025-12-10 21:53): refactor(ui): extract reusable card skeleton state
 // patch 3490 (2025-12-10 22:30): feat(ui): add responsive multi-column card grid layout
+// patch 3491 (2025-12-10 23:15): refactor(ui): extract reusable card skeleton state
