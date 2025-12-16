@@ -435,3 +435,4 @@
 // patch 3511 (2025-12-16 16:00): refactor(test): share fixture builders across specs
 // patch 3512 (2025-12-16 16:03): refactor(test): share fixture builders across specs
 // patch 3515 (2025-12-16 18:54): fix(test): stabilize async timer mocks in filter suite
+// patch 3518 (2025-12-16 23:31): test(ui): assert keyboard tab navigation inside modal dialog
