@@ -485,3 +485,4 @@
 // patch 3541 (2025-12-18 21:03): fix(api): handle network timeouts with clear retry messages
 // patch 3542 (2025-12-18 22:20): fix(api): handle network timeouts with clear retry messages
 // patch 3543 (2025-12-18 23:01): fix(api): handle network timeouts with clear retry messages
+// patch 3544 (2025-12-18 23:15): feat(api): add AbortController cancellation to fetch helper
