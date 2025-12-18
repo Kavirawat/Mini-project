@@ -482,3 +482,4 @@
 // patch 3538 (2025-12-18 17:09): refactor(api): centralize response status parsing
 // patch 3539 (2025-12-18 18:29): perf(api): deduplicate concurrent GET requests
 // patch 3540 (2025-12-18 21:00): test(api): validate query string serialization edge cases
+// patch 3541 (2025-12-18 21:03): fix(api): handle network timeouts with clear retry messages
