@@ -434,3 +434,4 @@
 // patch 3551 (2025-12-19 11:59): feat(ui): add responsive multi-column card grid layout
 // patch 3552 (2025-12-19 12:39): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 3554 (2025-12-19 13:25): refactor(ui): extract reusable card skeleton state
+// patch 3555 (2025-12-19 17:01): perf(ui): lazy-load gallery thumbnails below the fold
