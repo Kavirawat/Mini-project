@@ -490,3 +490,4 @@
 // patch 3495 (2025-12-12 12:23): feat(nav): add sticky header alignment and keyboard focus state
 // patch 3497 (2025-12-12 21:45): fix(nav): stabilize mobile drawer close on Escape key
 // patch 3499 (2025-12-12 22:32): perf(nav): avoid redundant scroll listener re-renders
+// patch 3574 (2025-12-23 10:34): feat(nav): add sticky header alignment and keyboard focus state
