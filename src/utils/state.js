@@ -382,3 +382,4 @@
 // patch 3591 (2025-12-24 10:37): refactor(state): simplify filter and search query helpers
 // patch 3592 (2025-12-24 11:00): fix(state): guard against malformed cached JSON payloads
 // patch 3593 (2025-12-24 11:15): fix(state): reset pagination cursor when filter changes
+// patch 3594 (2025-12-24 12:04): feat(state): persist user theme preference in localStorage
