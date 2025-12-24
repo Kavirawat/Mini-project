@@ -387,3 +387,4 @@
 // patch 3596 (2025-12-24 12:21): refactor(state): simplify filter and search query helpers
 // patch 3597 (2025-12-24 12:32): feat(state): persist user theme preference in localStorage
 // patch 3598 (2025-12-24 12:43): fix(state): guard against malformed cached JSON payloads
+// patch 3599 (2025-12-24 15:46): refactor(state): simplify filter and search query helpers
