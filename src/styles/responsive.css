@@ -421,3 +421,4 @@
 /* patch 3588 (2025-12-23 23:28): feat(layout): add fluid clamp typography scale */
 /* patch 3649 (2025-12-30 11:52): perf(layout): remove unused animation keyframes */
 /* patch 3651 (2025-12-30 16:59): perf(layout): remove unused animation keyframes */
+/* patch 3655 (2025-12-30 21:16): refactor(layout): simplify tablet and mobile media queries */
