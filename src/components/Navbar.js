@@ -519,3 +519,4 @@
 // patch 3709 (2026-01-05 11:42): perf(nav): avoid redundant scroll listener re-renders
 // patch 3710 (2026-01-05 12:26): fix(nav): stabilize mobile drawer close on Escape key
 // patch 3714 (2026-01-05 15:44): refactor(nav): unify active link state across routes
+// patch 3717 (2026-01-05 16:49): perf(nav): avoid redundant scroll listener re-renders
