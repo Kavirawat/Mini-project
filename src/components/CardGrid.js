@@ -461,3 +461,4 @@
 // patch 3753 (2026-01-07 17:40): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 3754 (2026-01-07 19:38): refactor(ui): extract reusable card skeleton state
 // patch 3757 (2026-01-07 22:27): fix(ui): align aspect-ratio framing on compact screens
+// patch 3758 (2026-01-07 22:40): perf(ui): lazy-load gallery thumbnails below the fold
