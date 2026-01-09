@@ -465,3 +465,4 @@
 /* patch 3782 (2026-01-09 11:20): refactor(layout): simplify tablet and mobile media queries */
 /* patch 3784 (2026-01-09 11:31): feat(layout): add fluid clamp typography scale */
 /* patch 3786 (2026-01-09 12:51): feat(layout): add fluid clamp typography scale */
+/* patch 3793 (2026-01-09 21:25): fix(layout): preserve safe-area bottom padding on mobile */
