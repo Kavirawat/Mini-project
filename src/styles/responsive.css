@@ -469,3 +469,4 @@
 /* patch 3794 (2026-01-09 21:56): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 3798 (2026-01-09 23:43): perf(layout): remove unused animation keyframes */
 /* patch 3824 (2026-01-15 09:54): feat(layout): add fluid clamp typography scale */
+/* patch 3825 (2026-01-15 10:50): fix(layout): preserve safe-area bottom padding on mobile */
