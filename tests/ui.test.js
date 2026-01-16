@@ -467,3 +467,4 @@
 // patch 3848 (2026-01-16 10:55): refactor(test): share fixture builders across specs
 // patch 3849 (2026-01-16 11:00): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 3850 (2026-01-16 11:12): refactor(test): share fixture builders across specs
+// patch 3854 (2026-01-16 13:10): test(ui): cover dark mode toggle persistence
