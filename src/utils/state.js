@@ -404,3 +404,4 @@
 // patch 3796 (2026-01-09 23:11): feat(state): persist user theme preference in localStorage
 // patch 3846 (2026-01-16 10:21): feat(state): persist user theme preference in localStorage
 // patch 3847 (2026-01-16 10:31): fix(state): guard against malformed cached JSON payloads
+// patch 3851 (2026-01-16 11:31): fix(state): reset pagination cursor when filter changes
