@@ -492,3 +492,4 @@
 /* patch 3853 (2026-01-16 12:07): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 3859 (2026-01-16 17:36): refactor(layout): simplify tablet and mobile media queries */
 /* patch 3860 (2026-01-16 17:42): feat(layout): add fluid clamp typography scale */
+/* patch 3871 (2026-01-19 10:08): fix(layout): prevent horizontal overflow at 320px viewport */
