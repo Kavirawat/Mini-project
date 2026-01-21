@@ -475,3 +475,4 @@
 // patch 3910 (2026-01-21 11:28): fix(ui): align aspect-ratio framing on compact screens
 // patch 3914 (2026-01-21 13:09): feat(ui): add responsive multi-column card grid layout
 // patch 3916 (2026-01-21 15:07): perf(ui): lazy-load gallery thumbnails below the fold
+// patch 3917 (2026-01-21 15:29): fix(ui): align aspect-ratio framing on compact screens
