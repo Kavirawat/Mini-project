@@ -538,3 +538,4 @@
 // patch 3927 (2026-01-22 10:35): refactor(nav): unify active link state across routes
 // patch 3928 (2026-01-22 10:41): test(nav): verify responsive menu toggle bounds
 // patch 3929 (2026-01-22 11:03): feat(nav): add sticky header alignment and keyboard focus state
+// patch 3930 (2026-01-22 11:16): fix(nav): stabilize mobile drawer close on Escape key
