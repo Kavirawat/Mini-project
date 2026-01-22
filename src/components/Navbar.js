@@ -1,1 +1,1 @@
-// rev 00938 (2026-01-22 11:09): feat(nav): polish sticky header responsiveness
+// rev 00941 (2026-01-22 12:06): feat(nav): polish sticky header responsiveness
