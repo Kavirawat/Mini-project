@@ -1,1 +1,1 @@
-// rev 01016 (2026-01-23 20:43): perf(ui): optimize card render memoization
+// rev 01020 (2026-01-23 22:15): feat(ui): tune card grid gap across breakpoints
