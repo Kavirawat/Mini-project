@@ -485,3 +485,4 @@
 - [2026-01-20 18:01] docs(a11y): add keyboard navigation audit notes
 - [2026-01-26 10:08] chore(docs): update setup instructions and scripts
 - [2026-01-26 11:19] chore(docs): update setup instructions and scripts
+- [2026-01-26 12:14] docs(a11y): add keyboard navigation audit notes
