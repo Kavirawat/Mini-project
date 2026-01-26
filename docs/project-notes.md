@@ -492,3 +492,4 @@
 - [2026-01-26 15:22] docs(ui): expand responsive testing checklist
 - [2026-01-26 16:22] docs(a11y): add keyboard navigation audit notes
 - [2026-01-26 16:29] docs(a11y): add keyboard navigation audit notes
+- [2026-01-26 16:43] docs(perf): record Core Web Vitals optimization checklist
