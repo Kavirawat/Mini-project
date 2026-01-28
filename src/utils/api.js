@@ -580,3 +580,4 @@
 // patch 4003 (2026-01-28 19:27): perf(api): deduplicate concurrent GET requests
 // patch 4004 (2026-01-28 21:23): perf(api): deduplicate concurrent GET requests
 // patch 4005 (2026-01-28 21:46): fix(api): handle network timeouts with clear retry messages
+// patch 4006 (2026-01-28 22:04): refactor(api): centralize response status parsing
