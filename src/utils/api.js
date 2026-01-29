@@ -586,3 +586,4 @@
 // patch 4013 (2026-01-29 15:20): refactor(api): centralize response status parsing
 // patch 4015 (2026-01-29 16:10): perf(api): deduplicate concurrent GET requests
 // patch 4017 (2026-01-29 17:12): refactor(api): centralize response status parsing
+// patch 4020 (2026-01-29 21:04): refactor(api): centralize response status parsing
