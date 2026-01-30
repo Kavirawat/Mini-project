@@ -499,3 +499,4 @@
 - [2026-01-26 22:48] docs(perf): record Core Web Vitals optimization checklist
 - [2026-01-26 22:59] docs(ui): expand responsive testing checklist
 - [2026-01-26 23:16] chore(docs): update setup instructions and scripts
+- [2026-01-30 12:56] docs(perf): record Core Web Vitals optimization checklist
