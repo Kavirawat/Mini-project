@@ -474,3 +474,4 @@
 // patch 4024 (2026-01-30 11:52): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 4025 (2026-01-30 11:59): fix(test): stabilize async timer mocks in filter suite
 // patch 4027 (2026-01-30 13:14): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 4036 (2026-01-30 22:50): refactor(test): share fixture builders across specs
