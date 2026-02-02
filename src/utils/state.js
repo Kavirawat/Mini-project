@@ -413,3 +413,4 @@
 // patch 4041 (2026-02-02 15:25): refactor(state): simplify filter and search query helpers
 // patch 4044 (2026-02-02 18:53): test(state): verify debounce cleanup on unmount
 // patch 4045 (2026-02-02 21:27): refactor(state): simplify filter and search query helpers
+// patch 4046 (2026-02-02 22:25): fix(state): guard against malformed cached JSON payloads
