@@ -588,3 +588,4 @@
 // patch 4017 (2026-01-29 17:12): refactor(api): centralize response status parsing
 // patch 4020 (2026-01-29 21:04): refactor(api): centralize response status parsing
 // patch 4052 (2026-02-03 10:40): refactor(api): centralize response status parsing
+// patch 4056 (2026-02-03 12:52): fix(api): handle network timeouts with clear retry messages
