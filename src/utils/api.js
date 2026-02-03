@@ -591,3 +591,4 @@
 // patch 4056 (2026-02-03 12:52): fix(api): handle network timeouts with clear retry messages
 // patch 4057 (2026-02-03 13:02): feat(api): add AbortController cancellation to fetch helper
 // patch 4058 (2026-02-03 13:20): refactor(api): centralize response status parsing
+// patch 4059 (2026-02-03 18:01): test(api): validate query string serialization edge cases
