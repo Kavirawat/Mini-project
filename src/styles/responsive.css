@@ -520,3 +520,4 @@
 /* patch 4066 (2026-02-04 11:18): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 4067 (2026-02-04 12:17): refactor(layout): simplify tablet and mobile media queries */
 /* patch 4068 (2026-02-04 15:52): refactor(layout): simplify tablet and mobile media queries */
+/* patch 4069 (2026-02-04 17:33): fix(layout): preserve safe-area bottom padding on mobile */
