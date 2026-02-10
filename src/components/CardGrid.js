@@ -1,1 +1,1 @@
-// rev 01621 (2026-02-10 19:28): perf(ui): optimize card render memoization
+// rev 01625 (2026-02-10 20:37): perf(ui): optimize card render memoization
