@@ -567,3 +567,4 @@
 // patch 4117 (2026-02-10 12:41): refactor(nav): unify active link state across routes
 // patch 4121 (2026-02-10 14:44): feat(nav): add sticky header alignment and keyboard focus state
 // patch 4123 (2026-02-10 15:07): feat(nav): add sticky header alignment and keyboard focus state
+// patch 4127 (2026-02-10 18:50): refactor(nav): unify active link state across routes
