@@ -430,3 +430,4 @@
 // patch 4111 (2026-02-09 18:57): fix(state): reset pagination cursor when filter changes
 // patch 4112 (2026-02-09 19:21): refactor(state): simplify filter and search query helpers
 // patch 4160 (2026-02-13 12:00): fix(state): guard against malformed cached JSON payloads
+// patch 4164 (2026-02-13 15:25): fix(state): guard against malformed cached JSON payloads
