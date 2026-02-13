@@ -481,3 +481,4 @@
 // patch 4088 (2026-02-05 21:26): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 4158 (2026-02-13 10:56): fix(test): stabilize async timer mocks in filter suite
 // patch 4161 (2026-02-13 12:19): test(a11y): verify ARIA labels on icon-only controls
+// patch 4162 (2026-02-13 12:38): fix(test): stabilize async timer mocks in filter suite
