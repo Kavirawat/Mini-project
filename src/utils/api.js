@@ -614,3 +614,4 @@
 // patch 4228 (2026-02-19 12:44): test(api): validate query string serialization edge cases
 // patch 4229 (2026-02-19 12:59): fix(api): handle network timeouts with clear retry messages
 // patch 4232 (2026-02-19 17:13): test(api): validate query string serialization edge cases
+// patch 4236 (2026-02-19 19:16): refactor(api): centralize response status parsing
