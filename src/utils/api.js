@@ -617,3 +617,4 @@
 // patch 4236 (2026-02-19 19:16): refactor(api): centralize response status parsing
 // patch 4238 (2026-02-20 12:35): perf(api): deduplicate concurrent GET requests
 // patch 4239 (2026-02-20 12:39): test(api): validate query string serialization edge cases
+// patch 4244 (2026-02-20 19:19): refactor(api): centralize response status parsing
