@@ -447,3 +447,4 @@
 // patch 4243 (2026-02-20 16:49): fix(state): guard against malformed cached JSON payloads
 // patch 4245 (2026-02-20 21:02): fix(state): guard against malformed cached JSON payloads
 // patch 4248 (2026-02-20 23:42): refactor(state): simplify filter and search query helpers
+// patch 4264 (2026-02-23 17:17): refactor(state): simplify filter and search query helpers
