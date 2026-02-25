@@ -450,3 +450,4 @@
 // patch 4264 (2026-02-23 17:17): refactor(state): simplify filter and search query helpers
 // patch 4267 (2026-02-23 22:09): fix(state): guard against malformed cached JSON payloads
 // patch 4268 (2026-02-23 22:33): feat(state): persist user theme preference in localStorage
+// patch 4284 (2026-02-25 10:15): fix(state): reset pagination cursor when filter changes
