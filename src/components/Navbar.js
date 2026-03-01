@@ -1,1 +1,1 @@
-// rev 02446 (2026-03-01 19:43): refactor(nav): simplify route link highlighting
+// rev 02454 (2026-03-01 21:37): refactor(nav): simplify route link highlighting
