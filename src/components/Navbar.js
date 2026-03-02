@@ -576,3 +576,4 @@
 // patch 4330 (2026-03-02 11:13): perf(nav): avoid redundant scroll listener re-renders
 // patch 4331 (2026-03-02 11:20): fix(nav): stabilize mobile drawer close on Escape key
 // patch 4336 (2026-03-02 13:10): feat(nav): add sticky header alignment and keyboard focus state
+// patch 4337 (2026-03-02 16:59): perf(nav): avoid redundant scroll listener re-renders
