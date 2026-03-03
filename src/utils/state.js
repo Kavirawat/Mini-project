@@ -467,3 +467,4 @@
 // patch 4343 (2026-03-03 16:34): fix(state): reset pagination cursor when filter changes
 // patch 4347 (2026-03-03 22:18): test(state): verify debounce cleanup on unmount
 // patch 4348 (2026-03-03 22:53): fix(state): guard against malformed cached JSON payloads
+// patch 4350 (2026-03-03 23:22): test(state): verify debounce cleanup on unmount
