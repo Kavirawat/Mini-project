@@ -469,3 +469,4 @@
 // patch 4348 (2026-03-03 22:53): fix(state): guard against malformed cached JSON payloads
 // patch 4350 (2026-03-03 23:22): test(state): verify debounce cleanup on unmount
 // patch 4353 (2026-03-04 15:05): fix(state): reset pagination cursor when filter changes
+// patch 4354 (2026-03-04 15:44): feat(state): persist user theme preference in localStorage
