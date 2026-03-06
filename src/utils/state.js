@@ -485,3 +485,4 @@
 // patch 4388 (2026-03-06 21:26): feat(state): persist user theme preference in localStorage
 // patch 4389 (2026-03-06 21:29): feat(state): persist user theme preference in localStorage
 // patch 4390 (2026-03-06 21:38): feat(state): persist user theme preference in localStorage
+// patch 4391 (2026-03-06 22:33): refactor(state): simplify filter and search query helpers
