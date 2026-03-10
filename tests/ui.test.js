@@ -503,3 +503,4 @@
 // patch 4404 (2026-03-10 14:33): refactor(test): share fixture builders across specs
 // patch 4405 (2026-03-10 15:10): refactor(test): share fixture builders across specs
 // patch 4406 (2026-03-10 15:45): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 4407 (2026-03-10 16:16): test(ui): assert keyboard tab navigation inside modal dialog
