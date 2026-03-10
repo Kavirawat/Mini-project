@@ -501,3 +501,4 @@
 // patch 4326 (2026-02-27 23:07): fix(test): stabilize async timer mocks in filter suite
 // patch 4400 (2026-03-10 10:31): refactor(test): share fixture builders across specs
 // patch 4404 (2026-03-10 14:33): refactor(test): share fixture builders across specs
+// patch 4405 (2026-03-10 15:10): refactor(test): share fixture builders across specs
