@@ -579,3 +579,4 @@
 /* patch 4437 (2026-03-12 16:43): refactor(layout): simplify tablet and mobile media queries */
 /* patch 4438 (2026-03-12 17:20): refactor(layout): simplify tablet and mobile media queries */
 /* patch 4439 (2026-03-12 18:59): perf(layout): remove unused animation keyframes */
+/* patch 4442 (2026-03-12 22:02): fix(layout): prevent horizontal overflow at 320px viewport */
