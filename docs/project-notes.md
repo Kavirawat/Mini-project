@@ -558,3 +558,4 @@
 - [2026-03-11 18:02] docs(a11y): add keyboard navigation audit notes
 - [2026-03-11 19:20] docs(a11y): add keyboard navigation audit notes
 - [2026-03-14 11:05] docs(a11y): add keyboard navigation audit notes
+- [2026-03-14 11:41] chore(docs): update setup instructions and scripts
