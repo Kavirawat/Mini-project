@@ -649,3 +649,4 @@
 // patch 4460 (2026-03-14 13:51): perf(api): deduplicate concurrent GET requests
 // patch 4461 (2026-03-14 14:04): fix(api): handle network timeouts with clear retry messages
 // patch 4462 (2026-03-14 14:09): test(api): validate query string serialization edge cases
+// patch 4465 (2026-03-14 20:05): perf(api): deduplicate concurrent GET requests
