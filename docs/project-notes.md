@@ -563,3 +563,4 @@
 - [2026-03-14 19:50] docs(arch): document design tokens and spacing grid
 - [2026-03-14 21:03] docs(a11y): add keyboard navigation audit notes
 - [2026-03-16 09:49] docs(perf): record Core Web Vitals optimization checklist
+- [2026-03-16 14:52] chore(docs): update setup instructions and scripts
