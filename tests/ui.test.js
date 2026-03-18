@@ -516,3 +516,4 @@
 // patch 4502 (2026-03-18 13:03): fix(test): stabilize async timer mocks in filter suite
 // patch 4503 (2026-03-18 13:07): test(ui): cover dark mode toggle persistence
 // patch 4504 (2026-03-18 15:43): test(a11y): verify ARIA labels on icon-only controls
+// patch 4505 (2026-03-18 17:43): test(ui): assert keyboard tab navigation inside modal dialog
