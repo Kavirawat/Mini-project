@@ -513,3 +513,4 @@
 // patch 4499 (2026-03-18 10:23): test(ui): cover dark mode toggle persistence
 // patch 4500 (2026-03-18 11:24): test(ui): cover dark mode toggle persistence
 // patch 4501 (2026-03-18 13:00): fix(test): stabilize async timer mocks in filter suite
+// patch 4502 (2026-03-18 13:03): fix(test): stabilize async timer mocks in filter suite
