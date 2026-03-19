@@ -658,3 +658,4 @@
 // patch 4517 (2026-03-19 12:48): refactor(api): centralize response status parsing
 // patch 4518 (2026-03-19 13:18): perf(api): deduplicate concurrent GET requests
 // patch 4519 (2026-03-19 13:26): test(api): validate query string serialization edge cases
+// patch 4520 (2026-03-19 17:08): fix(api): handle network timeouts with clear retry messages
