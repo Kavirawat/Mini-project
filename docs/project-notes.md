@@ -574,3 +574,4 @@
 - [2026-03-20 10:41] docs(arch): document design tokens and spacing grid
 - [2026-03-20 14:56] docs(perf): record Core Web Vitals optimization checklist
 - [2026-03-20 19:13] docs(perf): record Core Web Vitals optimization checklist
+- [2026-03-20 22:14] docs(ui): expand responsive testing checklist
