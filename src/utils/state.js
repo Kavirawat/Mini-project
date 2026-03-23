@@ -491,3 +491,4 @@
 // patch 4543 (2026-03-23 12:35): feat(state): persist user theme preference in localStorage
 // patch 4544 (2026-03-23 13:15): fix(state): reset pagination cursor when filter changes
 // patch 4545 (2026-03-23 14:46): fix(state): reset pagination cursor when filter changes
+// patch 4547 (2026-03-23 15:59): fix(state): reset pagination cursor when filter changes
