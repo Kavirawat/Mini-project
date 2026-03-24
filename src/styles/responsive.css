@@ -596,3 +596,4 @@
 /* patch 4560 (2026-03-24 11:08): feat(layout): add fluid clamp typography scale */
 /* patch 4561 (2026-03-24 13:07): refactor(layout): simplify tablet and mobile media queries */
 /* patch 4562 (2026-03-24 15:18): perf(layout): remove unused animation keyframes */
+/* patch 4563 (2026-03-24 15:28): fix(layout): prevent horizontal overflow at 320px viewport */
