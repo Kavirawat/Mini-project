@@ -1,3 +1,3 @@
 # Mini-project Engineering Notes
 
-- [2026-03-25 11:30] docs(perf): record bundle and image audit checklist (#3460)
+- [2026-03-25 12:38] chore(docs): sync engineering review log (#3464)
