@@ -675,3 +675,4 @@
 // patch 4627 (2026-03-30 15:25): refactor(api): centralize response status parsing
 // patch 4628 (2026-03-30 16:05): fix(api): handle network timeouts with clear retry messages
 // patch 4629 (2026-03-30 17:21): refactor(api): centralize response status parsing
+// patch 4630 (2026-03-30 17:30): test(api): validate query string serialization edge cases
