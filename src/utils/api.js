@@ -673,3 +673,4 @@
 // patch 4625 (2026-03-30 15:12): perf(api): deduplicate concurrent GET requests
 // patch 4626 (2026-03-30 15:22): perf(api): deduplicate concurrent GET requests
 // patch 4627 (2026-03-30 15:25): refactor(api): centralize response status parsing
+// patch 4628 (2026-03-30 16:05): fix(api): handle network timeouts with clear retry messages
