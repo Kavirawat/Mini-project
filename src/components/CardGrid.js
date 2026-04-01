@@ -1,1 +1,1 @@
-// rev 03747 (2026-04-01 12:43): fix(ui): preserve media aspect ratio on mobile
+// rev 03760 (2026-04-01 15:12): fix(ui): preserve media aspect ratio on mobile
