@@ -557,3 +557,4 @@
 // patch 4672 (2026-04-02 21:46): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 4673 (2026-04-02 22:52): test(ui): cover empty and error state fallbacks
 // patch 4686 (2026-04-04 11:44): test(ui): cover empty and error state fallbacks
+// patch 4688 (2026-04-04 13:32): fix(ui): align aspect-ratio framing on compact screens
