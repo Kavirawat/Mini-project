@@ -680,3 +680,4 @@
 // patch 4632 (2026-03-30 19:23): feat(api): add AbortController cancellation to fetch helper
 // patch 4687 (2026-04-04 12:24): feat(api): add AbortController cancellation to fetch helper
 // patch 4689 (2026-04-04 14:00): perf(api): deduplicate concurrent GET requests
+// patch 4691 (2026-04-04 19:50): refactor(api): centralize response status parsing
