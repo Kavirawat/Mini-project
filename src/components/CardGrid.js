@@ -559,3 +559,4 @@
 // patch 4686 (2026-04-04 11:44): test(ui): cover empty and error state fallbacks
 // patch 4688 (2026-04-04 13:32): fix(ui): align aspect-ratio framing on compact screens
 // patch 4690 (2026-04-04 19:45): test(ui): cover empty and error state fallbacks
+// patch 4693 (2026-04-04 20:33): test(ui): cover empty and error state fallbacks
