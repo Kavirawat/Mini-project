@@ -1,3 +1,3 @@
 # Mini-project Engineering Notes
 
-- [2026-04-05 20:32] docs(perf): record bundle and image audit checklist (#3971)
+- [2026-04-05 21:05] docs(ui): update 2026 layout refinement notes (#3972)
