@@ -533,3 +533,4 @@
 // patch 4841 (2026-04-16 10:16): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 4842 (2026-04-16 10:25): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 4843 (2026-04-16 10:29): test(ui): cover dark mode toggle persistence
+// patch 4844 (2026-04-16 10:38): test(ui): assert keyboard tab navigation inside modal dialog
