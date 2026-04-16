@@ -542,3 +542,4 @@
 // patch 4850 (2026-04-16 13:05): test(ui): cover dark mode toggle persistence
 // patch 4851 (2026-04-16 13:10): test(a11y): verify ARIA labels on icon-only controls
 // patch 4852 (2026-04-16 17:03): refactor(test): share fixture builders across specs
+// patch 4853 (2026-04-16 17:14): test(a11y): verify ARIA labels on icon-only controls
