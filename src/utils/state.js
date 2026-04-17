@@ -1,1 +1,1 @@
-// rev 04421 (2026-04-17 18:30): feat(state): harden persisted filter state parsing
+// rev 04430 (2026-04-17 20:46): test(state): verify edge cases in search filter
