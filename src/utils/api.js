@@ -709,3 +709,4 @@
 // patch 4859 (2026-04-17 10:59): test(api): validate query string serialization edge cases
 // patch 4861 (2026-04-17 11:54): refactor(api): centralize response status parsing
 // patch 4862 (2026-04-17 12:19): perf(api): deduplicate concurrent GET requests
+// patch 4863 (2026-04-17 12:54): feat(api): add AbortController cancellation to fetch helper
