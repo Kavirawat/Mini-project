@@ -646,3 +646,4 @@
 - [2026-04-20 16:44] docs(arch): document design tokens and spacing grid
 - [2026-04-20 17:06] docs(arch): document design tokens and spacing grid
 - [2026-04-20 17:57] docs(arch): document design tokens and spacing grid
+- [2026-04-20 18:00] docs(ui): expand responsive testing checklist
