@@ -633,3 +633,4 @@
 /* patch 4900 (2026-04-21 12:21): refactor(layout): simplify tablet and mobile media queries */
 /* patch 4901 (2026-04-21 12:30): fix(layout): preserve safe-area bottom padding on mobile */
 /* patch 4907 (2026-04-21 16:39): refactor(layout): simplify tablet and mobile media queries */
+/* patch 4910 (2026-04-21 19:19): fix(layout): prevent horizontal overflow at 320px viewport */
