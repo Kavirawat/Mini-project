@@ -654,3 +654,4 @@
 - [2026-04-24 11:38] chore(docs): update setup instructions and scripts
 - [2026-04-24 13:26] docs(arch): document design tokens and spacing grid
 - [2026-04-24 13:30] docs(a11y): add keyboard navigation audit notes
+- [2026-04-24 15:42] chore(docs): update setup instructions and scripts
