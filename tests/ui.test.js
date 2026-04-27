@@ -556,3 +556,4 @@
 // patch 4909 (2026-04-21 18:18): test(ui): cover dark mode toggle persistence
 // patch 4913 (2026-04-21 22:44): fix(test): stabilize async timer mocks in filter suite
 // patch 4973 (2026-04-27 10:22): test(ui): cover dark mode toggle persistence
+// patch 4974 (2026-04-27 10:35): refactor(test): share fixture builders across specs
