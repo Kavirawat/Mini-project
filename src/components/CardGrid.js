@@ -572,3 +572,4 @@
 // patch 4797 (2026-04-13 22:14): fix(ui): align aspect-ratio framing on compact screens
 // patch 4799 (2026-04-13 23:12): fix(ui): align aspect-ratio framing on compact screens
 // patch 4800 (2026-04-13 23:28): fix(ui): align aspect-ratio framing on compact screens
+// patch 4972 (2026-04-27 09:45): fix(ui): align aspect-ratio framing on compact screens
