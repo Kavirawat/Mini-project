@@ -645,3 +645,4 @@
 /* patch 4986 (2026-04-28 11:17): refactor(layout): simplify tablet and mobile media queries */
 /* patch 4987 (2026-04-28 11:21): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 4988 (2026-04-28 12:20): fix(layout): preserve safe-area bottom padding on mobile */
+/* patch 4989 (2026-04-28 21:20): perf(layout): remove unused animation keyframes */
