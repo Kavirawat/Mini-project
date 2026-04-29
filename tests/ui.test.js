@@ -559,3 +559,4 @@
 // patch 4974 (2026-04-27 10:35): refactor(test): share fixture builders across specs
 // patch 4978 (2026-04-27 12:22): fix(test): stabilize async timer mocks in filter suite
 // patch 4979 (2026-04-27 16:25): fix(test): stabilize async timer mocks in filter suite
+// patch 4993 (2026-04-29 10:55): test(ui): assert keyboard tab navigation inside modal dialog
