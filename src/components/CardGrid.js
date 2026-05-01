@@ -580,3 +580,4 @@
 // patch 5004 (2026-05-01 13:04): feat(ui): add responsive multi-column card grid layout
 // patch 5005 (2026-05-01 13:17): feat(ui): add responsive multi-column card grid layout
 // patch 5006 (2026-05-01 18:34): perf(ui): lazy-load gallery thumbnails below the fold
+// patch 5007 (2026-05-01 18:57): perf(ui): lazy-load gallery thumbnails below the fold
