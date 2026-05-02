@@ -646,3 +646,4 @@
 // patch 4998 (2026-04-29 16:31): test(nav): verify responsive menu toggle bounds
 // patch 4999 (2026-04-29 17:46): fix(nav): stabilize mobile drawer close on Escape key
 // patch 5001 (2026-04-29 18:46): refactor(nav): unify active link state across routes
+// patch 5009 (2026-05-02 12:16): test(nav): verify responsive menu toggle bounds
