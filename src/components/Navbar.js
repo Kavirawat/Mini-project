@@ -663,3 +663,4 @@
 // patch 5039 (2026-05-08 15:11): test(nav): verify responsive menu toggle bounds
 // patch 5040 (2026-05-08 15:55): test(nav): verify responsive menu toggle bounds
 // patch 5041 (2026-05-08 16:45): perf(nav): avoid redundant scroll listener re-renders
+// patch 5042 (2026-05-08 17:33): refactor(nav): unify active link state across routes
