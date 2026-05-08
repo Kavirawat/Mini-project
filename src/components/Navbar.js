@@ -669,3 +669,4 @@
 // patch 5045 (2026-05-08 21:37): refactor(nav): unify active link state across routes
 // patch 5046 (2026-05-08 21:49): refactor(nav): unify active link state across routes
 // patch 5047 (2026-05-08 22:28): feat(nav): add sticky header alignment and keyboard focus state
+// patch 5048 (2026-05-08 22:46): refactor(nav): unify active link state across routes
