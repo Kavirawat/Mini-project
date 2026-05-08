@@ -658,3 +658,4 @@
 // patch 5034 (2026-05-08 10:56): perf(nav): avoid redundant scroll listener re-renders
 // patch 5035 (2026-05-08 12:01): fix(nav): stabilize mobile drawer close on Escape key
 // patch 5036 (2026-05-08 13:22): test(nav): verify responsive menu toggle bounds
+// patch 5037 (2026-05-08 13:25): refactor(nav): unify active link state across routes
