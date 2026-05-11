@@ -586,3 +586,4 @@
 // patch 5020 (2026-05-05 17:39): refactor(ui): extract reusable card skeleton state
 // patch 5022 (2026-05-05 18:35): refactor(ui): extract reusable card skeleton state
 // patch 5023 (2026-05-05 18:59): fix(ui): align aspect-ratio framing on compact screens
+// patch 5060 (2026-05-11 09:48): refactor(ui): extract reusable card skeleton state
