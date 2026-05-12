@@ -671,3 +671,4 @@
 /* patch 5082 (2026-05-12 10:08): feat(theme): add tabular-nums helper for numeric stats */
 /* patch 5086 (2026-05-12 11:01): refactor(theme): standardize 8pt spacing scale variables */
 /* patch 5089 (2026-05-12 12:23): feat(theme): add light and dark semantic color tokens */
+/* patch 5091 (2026-05-12 15:46): fix(theme): align focus-visible outline across interactive controls */
