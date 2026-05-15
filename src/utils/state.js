@@ -532,3 +532,4 @@
 // patch 5147 (2026-05-15 21:15): refactor(state): simplify filter and search query helpers
 // patch 5148 (2026-05-15 21:39): fix(state): reset pagination cursor when filter changes
 // patch 5149 (2026-05-15 21:43): fix(state): reset pagination cursor when filter changes
+// patch 5150 (2026-05-15 23:16): fix(state): reset pagination cursor when filter changes
