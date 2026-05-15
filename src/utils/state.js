@@ -529,3 +529,4 @@
 // patch 5139 (2026-05-15 11:00): refactor(state): simplify filter and search query helpers
 // patch 5141 (2026-05-15 11:32): fix(state): guard against malformed cached JSON payloads
 // patch 5146 (2026-05-15 16:54): feat(state): persist user theme preference in localStorage
+// patch 5147 (2026-05-15 21:15): refactor(state): simplify filter and search query helpers
