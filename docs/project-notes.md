@@ -680,3 +680,4 @@
 - [2026-05-09 20:42] docs(perf): record Core Web Vitals optimization checklist
 - [2026-05-09 21:33] docs(a11y): add keyboard navigation audit notes
 - [2026-05-16 12:36] docs(arch): document design tokens and spacing grid
+- [2026-05-16 17:02] docs(ui): expand responsive testing checklist
