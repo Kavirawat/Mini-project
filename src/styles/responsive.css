@@ -692,3 +692,4 @@
 /* patch 5176 (2026-05-18 16:33): feat(layout): add fluid clamp typography scale */
 /* patch 5177 (2026-05-18 16:36): feat(layout): add fluid clamp typography scale */
 /* patch 5178 (2026-05-18 17:14): feat(layout): add fluid clamp typography scale */
+/* patch 5179 (2026-05-18 18:01): fix(layout): prevent horizontal overflow at 320px viewport */
