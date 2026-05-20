@@ -724,3 +724,4 @@
 /* patch 5219 (2026-05-20 21:40): refactor(layout): simplify tablet and mobile media queries */
 /* patch 5220 (2026-05-20 21:49): fix(layout): preserve safe-area bottom padding on mobile */
 /* patch 5222 (2026-05-20 23:22): refactor(layout): simplify tablet and mobile media queries */
+/* patch 5223 (2026-05-20 23:32): feat(layout): add fluid clamp typography scale */
