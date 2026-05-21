@@ -619,3 +619,4 @@
 // patch 5119 (2026-05-13 23:14): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 5120 (2026-05-13 23:32): test(ui): cover empty and error state fallbacks
 // patch 5228 (2026-05-21 10:45): fix(ui): align aspect-ratio framing on compact screens
+// patch 5229 (2026-05-21 10:48): refactor(ui): extract reusable card skeleton state
