@@ -726,3 +726,4 @@
 // patch 5145 (2026-05-15 16:39): fix(api): handle network timeouts with clear retry messages
 // patch 5151 (2026-05-15 23:27): perf(api): deduplicate concurrent GET requests
 // patch 5246 (2026-05-22 10:56): perf(api): deduplicate concurrent GET requests
+// patch 5247 (2026-05-22 11:48): refactor(api): centralize response status parsing
