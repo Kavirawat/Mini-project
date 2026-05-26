@@ -1,1 +1,1 @@
-// rev 05970 (2026-05-26 21:33): feat(nav): polish sticky header responsiveness
+// rev 05971 (2026-05-26 21:50): refactor(nav): simplify route link highlighting
