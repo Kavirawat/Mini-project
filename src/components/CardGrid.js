@@ -631,3 +631,4 @@
 // patch 5290 (2026-05-26 12:26): fix(ui): align aspect-ratio framing on compact screens
 // patch 5291 (2026-05-26 12:36): test(ui): cover empty and error state fallbacks
 // patch 5294 (2026-05-26 13:05): test(ui): cover empty and error state fallbacks
+// patch 5296 (2026-05-26 15:36): refactor(ui): extract reusable card skeleton state
