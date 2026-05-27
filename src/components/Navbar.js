@@ -686,3 +686,4 @@
 // patch 5305 (2026-05-27 10:06): test(nav): verify responsive menu toggle bounds
 // patch 5311 (2026-05-27 16:40): perf(nav): avoid redundant scroll listener re-renders
 // patch 5312 (2026-05-27 16:52): feat(nav): add sticky header alignment and keyboard focus state
+// patch 5313 (2026-05-27 17:01): test(nav): verify responsive menu toggle bounds
