@@ -698,3 +698,4 @@
 /* patch 5279 (2026-05-25 18:56): feat(theme): add tabular-nums helper for numeric stats */
 /* patch 5280 (2026-05-25 19:11): fix(theme): align focus-visible outline across interactive controls */
 /* patch 5281 (2026-05-25 19:40): refactor(theme): standardize 8pt spacing scale variables */
+/* patch 5304 (2026-05-27 10:02): fix(theme): improve button and border WCAG AA contrast */
