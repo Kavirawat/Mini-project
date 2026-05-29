@@ -695,3 +695,4 @@
 // patch 5342 (2026-05-29 11:01): feat(nav): add sticky header alignment and keyboard focus state
 // patch 5346 (2026-05-29 13:06): feat(nav): add sticky header alignment and keyboard focus state
 // patch 5347 (2026-05-29 13:15): feat(nav): add sticky header alignment and keyboard focus state
+// patch 5348 (2026-05-29 13:21): perf(nav): avoid redundant scroll listener re-renders
