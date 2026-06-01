@@ -541,3 +541,4 @@
 // patch 5378 (2026-06-01 13:01): fix(state): guard against malformed cached JSON payloads
 // patch 5381 (2026-06-01 19:22): test(state): verify debounce cleanup on unmount
 // patch 5382 (2026-06-01 21:01): test(state): verify debounce cleanup on unmount
+// patch 5387 (2026-06-01 23:45): test(state): verify debounce cleanup on unmount
