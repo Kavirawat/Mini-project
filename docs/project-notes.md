@@ -741,3 +741,4 @@
 - [2026-06-03 18:26] docs(ui): expand responsive testing checklist
 - [2026-06-03 18:44] chore(docs): update setup instructions and scripts
 - [2026-06-03 19:09] chore(docs): update setup instructions and scripts
+- [2026-06-03 19:25] chore(docs): update setup instructions and scripts
