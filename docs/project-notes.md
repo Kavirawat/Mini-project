@@ -722,3 +722,4 @@
 - [2026-06-02 18:58] docs(arch): document design tokens and spacing grid
 - [2026-06-03 10:56] docs(a11y): add keyboard navigation audit notes
 - [2026-06-03 11:12] chore(docs): update setup instructions and scripts
+- [2026-06-03 11:16] docs(a11y): add keyboard navigation audit notes
