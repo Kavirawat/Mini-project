@@ -1,1 +1,1 @@
-// rev 06211 (2026-06-04 12:39): fix(state): clear stale selection on view change
+// rev 06213 (2026-06-04 12:59): test(state): verify edge cases in search filter
