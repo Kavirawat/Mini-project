@@ -648,3 +648,4 @@
 // patch 5453 (2026-06-05 17:04): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 5454 (2026-06-05 18:07): test(ui): cover empty and error state fallbacks
 // patch 5455 (2026-06-05 21:00): test(ui): cover empty and error state fallbacks
+// patch 5456 (2026-06-05 21:25): perf(ui): lazy-load gallery thumbnails below the fold
