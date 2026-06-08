@@ -725,3 +725,4 @@
 /* patch 5472 (2026-06-08 09:58): refactor(theme): standardize 8pt spacing scale variables */
 /* patch 5473 (2026-06-08 10:05): feat(theme): add light and dark semantic color tokens */
 /* patch 5475 (2026-06-08 11:12): fix(theme): improve button and border WCAG AA contrast */
+/* patch 5482 (2026-06-08 17:26): fix(theme): align focus-visible outline across interactive controls */
