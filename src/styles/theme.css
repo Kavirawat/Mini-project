@@ -724,3 +724,4 @@
 /* patch 5368 (2026-05-30 22:35): feat(theme): add tabular-nums helper for numeric stats */
 /* patch 5472 (2026-06-08 09:58): refactor(theme): standardize 8pt spacing scale variables */
 /* patch 5473 (2026-06-08 10:05): feat(theme): add light and dark semantic color tokens */
+/* patch 5475 (2026-06-08 11:12): fix(theme): improve button and border WCAG AA contrast */
