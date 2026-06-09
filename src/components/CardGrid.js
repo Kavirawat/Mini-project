@@ -660,3 +660,4 @@
 // patch 5481 (2026-06-08 17:10): refactor(ui): extract reusable card skeleton state
 // patch 5486 (2026-06-09 10:44): test(ui): cover empty and error state fallbacks
 // patch 5489 (2026-06-09 11:55): feat(ui): add responsive multi-column card grid layout
+// patch 5490 (2026-06-09 12:19): fix(ui): align aspect-ratio framing on compact screens
