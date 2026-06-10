@@ -584,3 +584,4 @@
 // patch 5351 (2026-05-29 14:47): refactor(test): share fixture builders across specs
 // patch 5352 (2026-05-29 16:42): fix(test): stabilize async timer mocks in filter suite
 // patch 5356 (2026-05-29 19:26): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 5501 (2026-06-10 10:04): test(a11y): verify ARIA labels on icon-only controls
