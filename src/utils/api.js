@@ -739,3 +739,4 @@
 // patch 5553 (2026-06-15 12:11): refactor(api): centralize response status parsing
 // patch 5557 (2026-06-15 16:23): refactor(api): centralize response status parsing
 // patch 5558 (2026-06-15 17:20): fix(api): handle network timeouts with clear retry messages
+// patch 5559 (2026-06-15 17:55): refactor(api): centralize response status parsing
