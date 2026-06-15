@@ -596,3 +596,4 @@
 // patch 5516 (2026-06-10 18:21): fix(test): stabilize async timer mocks in filter suite
 // patch 5551 (2026-06-15 11:14): test(a11y): verify ARIA labels on icon-only controls
 // patch 5562 (2026-06-15 22:39): fix(test): stabilize async timer mocks in filter suite
+// patch 5564 (2026-06-15 23:09): refactor(test): share fixture builders across specs
