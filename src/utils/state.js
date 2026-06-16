@@ -564,3 +564,4 @@
 // patch 5573 (2026-06-16 15:04): refactor(state): simplify filter and search query helpers
 // patch 5574 (2026-06-16 17:12): test(state): verify debounce cleanup on unmount
 // patch 5575 (2026-06-16 17:32): fix(state): guard against malformed cached JSON payloads
+// patch 5576 (2026-06-16 18:55): fix(state): reset pagination cursor when filter changes
