@@ -682,3 +682,4 @@
 // patch 5626 (2026-06-22 10:44): feat(ui): add responsive multi-column card grid layout
 // patch 5627 (2026-06-22 11:25): refactor(ui): extract reusable card skeleton state
 // patch 5628 (2026-06-22 12:00): feat(ui): add responsive multi-column card grid layout
+// patch 5630 (2026-06-22 12:40): perf(ui): lazy-load gallery thumbnails below the fold
