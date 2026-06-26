@@ -1,1 +1,1 @@
-// rev 07056 (2026-06-26 11:54): fix(state): clear stale selection on view change
+// rev 07066 (2026-06-26 14:08): fix(state): clear stale selection on view change
