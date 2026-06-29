@@ -717,3 +717,4 @@
 // patch 5673 (2026-06-25 21:29): refactor(nav): unify active link state across routes
 // patch 5674 (2026-06-25 22:04): refactor(nav): unify active link state across routes
 // patch 5675 (2026-06-25 22:48): fix(nav): stabilize mobile drawer close on Escape key
+// patch 5698 (2026-06-29 11:07): refactor(nav): unify active link state across routes
