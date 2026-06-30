@@ -806,3 +806,4 @@
 /* patch 5712 (2026-06-30 22:20): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 5713 (2026-06-30 22:45): fix(layout): preserve safe-area bottom padding on mobile */
 /* patch 5714 (2026-06-30 23:11): fix(layout): prevent horizontal overflow at 320px viewport */
+/* patch 5715 (2026-06-30 23:43): refactor(layout): simplify tablet and mobile media queries */
