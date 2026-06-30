@@ -1,1 +1,1 @@
-// rev 07169 (2026-06-30 11:42): feat(state): harden persisted filter state parsing
+// rev 07172 (2026-06-30 12:33): fix(state): clear stale selection on view change
