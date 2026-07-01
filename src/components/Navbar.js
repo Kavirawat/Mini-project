@@ -723,3 +723,4 @@
 // patch 5704 (2026-06-29 21:13): fix(nav): stabilize mobile drawer close on Escape key
 // patch 5705 (2026-06-29 22:10): feat(nav): add sticky header alignment and keyboard focus state
 // patch 5706 (2026-06-29 22:22): refactor(nav): unify active link state across routes
+// patch 5717 (2026-07-01 10:58): fix(nav): stabilize mobile drawer close on Escape key
