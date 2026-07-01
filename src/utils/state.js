@@ -573,3 +573,4 @@
 // patch 5653 (2026-06-24 12:57): test(state): verify debounce cleanup on unmount
 // patch 5656 (2026-06-24 17:38): feat(state): persist user theme preference in localStorage
 // patch 5658 (2026-06-24 18:46): test(state): verify debounce cleanup on unmount
+// patch 5721 (2026-07-01 13:20): test(state): verify debounce cleanup on unmount
