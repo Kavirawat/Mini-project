@@ -771,3 +771,4 @@
 // patch 5701 (2026-06-29 14:48): feat(api): add AbortController cancellation to fetch helper
 // patch 5702 (2026-06-29 15:09): test(api): validate query string serialization edge cases
 // patch 5703 (2026-06-29 17:08): feat(api): add AbortController cancellation to fetch helper
+// patch 5716 (2026-07-01 10:22): fix(api): handle network timeouts with clear retry messages
