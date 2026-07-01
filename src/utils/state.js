@@ -575,3 +575,4 @@
 // patch 5658 (2026-06-24 18:46): test(state): verify debounce cleanup on unmount
 // patch 5721 (2026-07-01 13:20): test(state): verify debounce cleanup on unmount
 // patch 5722 (2026-07-01 16:35): refactor(state): simplify filter and search query helpers
+// patch 5723 (2026-07-01 18:13): feat(state): persist user theme preference in localStorage
