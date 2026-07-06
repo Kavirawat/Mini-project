@@ -693,3 +693,4 @@
 // patch 5757 (2026-07-06 11:57): test(ui): cover empty and error state fallbacks
 // patch 5761 (2026-07-06 17:12): feat(ui): add responsive multi-column card grid layout
 // patch 5762 (2026-07-06 18:04): feat(ui): add responsive multi-column card grid layout
+// patch 5765 (2026-07-06 18:32): refactor(ui): extract reusable card skeleton state
