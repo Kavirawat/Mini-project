@@ -690,3 +690,4 @@
 // patch 5645 (2026-06-23 21:43): refactor(ui): extract reusable card skeleton state
 // patch 5753 (2026-07-06 10:19): fix(ui): align aspect-ratio framing on compact screens
 // patch 5755 (2026-07-06 11:07): fix(ui): align aspect-ratio framing on compact screens
+// patch 5757 (2026-07-06 11:57): test(ui): cover empty and error state fallbacks
