@@ -782,3 +782,4 @@
 - [2026-07-04 14:18] docs(perf): record Core Web Vitals optimization checklist
 - [2026-07-04 19:31] docs(arch): document design tokens and spacing grid
 - [2026-07-07 10:06] chore(docs): update setup instructions and scripts
+- [2026-07-07 10:23] docs(a11y): add keyboard navigation audit notes
