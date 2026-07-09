@@ -586,3 +586,4 @@
 // patch 5790 (2026-07-08 22:26): fix(state): reset pagination cursor when filter changes
 // patch 5792 (2026-07-08 22:39): fix(state): guard against malformed cached JSON payloads
 // patch 5794 (2026-07-08 22:52): test(state): verify debounce cleanup on unmount
+// patch 5796 (2026-07-09 09:54): fix(state): guard against malformed cached JSON payloads
