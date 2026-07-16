@@ -830,3 +830,4 @@
 /* patch 5829 (2026-07-13 21:33): refactor(layout): simplify tablet and mobile media queries */
 /* patch 5862 (2026-07-16 10:25): refactor(layout): simplify tablet and mobile media queries */
 /* patch 5863 (2026-07-16 10:45): feat(layout): add fluid clamp typography scale */
+/* patch 5865 (2026-07-16 11:18): perf(layout): remove unused animation keyframes */
