@@ -1,1 +1,1 @@
-// rev 07737 (2026-07-17 18:52): refactor(nav): simplify route link highlighting
+// rev 07744 (2026-07-17 19:51): fix(nav): refine keyboard navigation focus ring
