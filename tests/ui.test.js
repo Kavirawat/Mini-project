@@ -606,3 +606,4 @@
 // patch 5781 (2026-07-07 19:39): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 5898 (2026-07-19 10:33): test(ui): cover dark mode toggle persistence
 // patch 5899 (2026-07-19 13:23): test(ui): cover dark mode toggle persistence
+// patch 5900 (2026-07-19 19:30): fix(test): stabilize async timer mocks in filter suite
