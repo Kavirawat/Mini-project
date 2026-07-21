@@ -839,3 +839,4 @@
 /* patch 5882 (2026-07-17 17:03): perf(layout): remove unused animation keyframes */
 /* patch 5883 (2026-07-17 18:55): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 5888 (2026-07-17 23:25): fix(layout): preserve safe-area bottom padding on mobile */
+/* patch 5921 (2026-07-21 11:11): perf(layout): remove unused animation keyframes */
