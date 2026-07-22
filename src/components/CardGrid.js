@@ -729,3 +729,4 @@
 // patch 5934 (2026-07-22 11:33): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 5935 (2026-07-22 12:29): refactor(ui): extract reusable card skeleton state
 // patch 5936 (2026-07-22 13:08): test(ui): cover empty and error state fallbacks
+// patch 5937 (2026-07-22 15:36): perf(ui): lazy-load gallery thumbnails below the fold
