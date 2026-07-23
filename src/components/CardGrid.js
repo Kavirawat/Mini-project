@@ -753,3 +753,4 @@
 // patch 5958 (2026-07-23 17:51): refactor(ui): extract reusable card skeleton state
 // patch 5959 (2026-07-23 21:23): test(ui): cover empty and error state fallbacks
 // patch 5960 (2026-07-23 22:33): test(ui): cover empty and error state fallbacks
+// patch 5961 (2026-07-23 22:43): test(ui): cover empty and error state fallbacks
