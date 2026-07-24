@@ -802,3 +802,4 @@
 - [2026-07-24 12:38] chore(docs): update setup instructions and scripts
 - [2026-07-24 14:40] docs(arch): document design tokens and spacing grid
 - [2026-07-24 15:33] docs(a11y): add keyboard navigation audit notes
+- [2026-07-24 17:59] docs(ui): expand responsive testing checklist
