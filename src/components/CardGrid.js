@@ -1,1 +1,1 @@
-// rev 07975 (2026-07-26 12:20): fix(ui): preserve media aspect ratio on mobile
+// rev 07985 (2026-07-26 14:14): feat(ui): tune card grid gap across breakpoints
