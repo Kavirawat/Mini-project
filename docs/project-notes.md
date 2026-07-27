@@ -809,3 +809,4 @@
 - [2026-07-27 15:25] chore(docs): update setup instructions and scripts
 - [2026-07-27 16:24] docs(perf): record Core Web Vitals optimization checklist
 - [2026-07-27 16:55] docs(a11y): add keyboard navigation audit notes
+- [2026-07-27 19:11] docs(perf): record Core Web Vitals optimization checklist
