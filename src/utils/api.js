@@ -797,3 +797,4 @@
 // patch 5901 (2026-07-19 21:00): refactor(api): centralize response status parsing
 // patch 5902 (2026-07-19 21:04): fix(api): handle network timeouts with clear retry messages
 // patch 5903 (2026-07-19 21:40): perf(api): deduplicate concurrent GET requests
+// patch 5998 (2026-07-28 10:56): test(api): validate query string serialization edge cases
