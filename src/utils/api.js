@@ -801,3 +801,4 @@
 // patch 5999 (2026-07-28 11:21): test(api): validate query string serialization edge cases
 // patch 6001 (2026-07-28 12:29): refactor(api): centralize response status parsing
 // patch 6002 (2026-07-28 12:33): fix(api): handle network timeouts with clear retry messages
+// patch 6003 (2026-07-28 12:39): refactor(api): centralize response status parsing
