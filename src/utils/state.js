@@ -619,3 +619,4 @@
 // patch 6019 (2026-07-29 16:29): feat(state): persist user theme preference in localStorage
 // patch 6021 (2026-07-29 17:27): feat(state): persist user theme preference in localStorage
 // patch 6023 (2026-07-29 17:50): fix(state): guard against malformed cached JSON payloads
+// patch 6026 (2026-07-29 22:36): feat(state): persist user theme preference in localStorage
