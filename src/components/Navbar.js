@@ -741,3 +741,4 @@
 // patch 5974 (2026-07-24 16:19): test(nav): verify responsive menu toggle bounds
 // patch 6052 (2026-08-03 11:02): test(nav): verify responsive menu toggle bounds
 // patch 6054 (2026-08-03 11:36): test(nav): verify responsive menu toggle bounds
+// patch 6058 (2026-08-03 21:40): feat(nav): add sticky header alignment and keyboard focus state
