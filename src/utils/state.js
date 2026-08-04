@@ -626,3 +626,4 @@
 // patch 6050 (2026-08-01 21:29): fix(state): reset pagination cursor when filter changes
 // patch 6061 (2026-08-04 09:53): test(state): verify debounce cleanup on unmount
 // patch 6062 (2026-08-04 10:22): refactor(state): simplify filter and search query helpers
+// patch 6065 (2026-08-04 16:47): test(state): verify debounce cleanup on unmount
