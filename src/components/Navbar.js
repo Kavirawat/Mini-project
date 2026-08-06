@@ -750,3 +750,4 @@
 // patch 6082 (2026-08-06 10:53): perf(nav): avoid redundant scroll listener re-renders
 // patch 6084 (2026-08-06 12:24): test(nav): verify responsive menu toggle bounds
 // patch 6086 (2026-08-06 17:58): fix(nav): stabilize mobile drawer close on Escape key
+// patch 6089 (2026-08-06 22:05): feat(nav): add sticky header alignment and keyboard focus state
