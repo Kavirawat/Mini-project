@@ -818,3 +818,4 @@
 - [2026-08-07 12:41] docs(arch): document design tokens and spacing grid
 - [2026-08-07 15:08] docs(arch): document design tokens and spacing grid
 - [2026-08-07 19:16] docs(arch): document design tokens and spacing grid
+- [2026-08-07 21:11] docs(perf): record Core Web Vitals optimization checklist
