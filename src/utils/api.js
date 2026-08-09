@@ -812,3 +812,4 @@
 // patch 6056 (2026-08-03 19:05): fix(api): handle network timeouts with clear retry messages
 // patch 6057 (2026-08-03 19:42): refactor(api): centralize response status parsing
 // patch 6059 (2026-08-03 21:52): fix(api): handle network timeouts with clear retry messages
+// patch 6106 (2026-08-09 12:45): fix(api): handle network timeouts with clear retry messages
