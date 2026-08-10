@@ -777,3 +777,4 @@
 // patch 6088 (2026-08-06 21:19): refactor(ui): extract reusable card skeleton state
 // patch 6115 (2026-08-10 13:24): test(ui): cover empty and error state fallbacks
 // patch 6116 (2026-08-10 15:19): refactor(ui): extract reusable card skeleton state
+// patch 6121 (2026-08-10 18:02): perf(ui): lazy-load gallery thumbnails below the fold
