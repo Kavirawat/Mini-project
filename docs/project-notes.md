@@ -822,3 +822,4 @@
 - [2026-08-07 22:14] docs(perf): record Core Web Vitals optimization checklist
 - [2026-08-07 23:05] docs(perf): record Core Web Vitals optimization checklist
 - [2026-08-11 15:35] docs(a11y): add keyboard navigation audit notes
+- [2026-08-11 16:15] docs(perf): record Core Web Vitals optimization checklist
