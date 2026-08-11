@@ -820,3 +820,4 @@
 // patch 6131 (2026-08-11 12:50): perf(api): deduplicate concurrent GET requests
 // patch 6135 (2026-08-11 16:06): refactor(api): centralize response status parsing
 // patch 6138 (2026-08-11 17:46): fix(api): handle network timeouts with clear retry messages
+// patch 6139 (2026-08-11 18:30): perf(api): deduplicate concurrent GET requests
