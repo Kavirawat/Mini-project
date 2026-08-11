@@ -815,3 +815,4 @@
 // patch 6106 (2026-08-09 12:45): fix(api): handle network timeouts with clear retry messages
 // patch 6108 (2026-08-09 18:41): fix(api): handle network timeouts with clear retry messages
 // patch 6128 (2026-08-11 09:53): refactor(api): centralize response status parsing
+// patch 6129 (2026-08-11 10:22): test(api): validate query string serialization edge cases
