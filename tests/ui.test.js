@@ -645,3 +645,4 @@
 // patch 6178 (2026-08-13 22:00): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 6179 (2026-08-13 23:05): refactor(test): share fixture builders across specs
 // patch 6180 (2026-08-13 23:15): test(a11y): verify ARIA labels on icon-only controls
+// patch 6181 (2026-08-13 23:22): test(ui): cover dark mode toggle persistence
