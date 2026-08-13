@@ -639,3 +639,4 @@
 // patch 6172 (2026-08-13 15:36): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 6173 (2026-08-13 21:01): test(ui): cover dark mode toggle persistence
 // patch 6174 (2026-08-13 21:27): test(ui): cover dark mode toggle persistence
+// patch 6175 (2026-08-13 21:38): test(ui): assert keyboard tab navigation inside modal dialog
