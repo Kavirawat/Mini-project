@@ -660,3 +660,4 @@
 // patch 6196 (2026-08-14 15:41): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 6198 (2026-08-14 19:01): test(a11y): verify ARIA labels on icon-only controls
 // patch 6199 (2026-08-14 21:20): fix(test): stabilize async timer mocks in filter suite
+// patch 6202 (2026-08-14 23:43): test(ui): cover dark mode toggle persistence
