@@ -652,3 +652,4 @@
 // patch 6185 (2026-08-13 23:55): refactor(test): share fixture builders across specs
 // patch 6186 (2026-08-14 09:48): test(ui): cover dark mode toggle persistence
 // patch 6189 (2026-08-14 10:59): refactor(test): share fixture builders across specs
+// patch 6190 (2026-08-14 11:15): fix(test): stabilize async timer mocks in filter suite
