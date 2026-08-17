@@ -1,1 +1,1 @@
-// rev 08709 (2026-08-17 10:41): perf(ui): optimize card render memoization
+// rev 08719 (2026-08-17 12:33): fix(ui): preserve media aspect ratio on mobile
