@@ -782,3 +782,4 @@
 // patch 6261 (2026-08-19 15:27): feat(nav): add sticky header alignment and keyboard focus state
 // patch 6262 (2026-08-19 15:46): perf(nav): avoid redundant scroll listener re-renders
 // patch 6263 (2026-08-19 16:11): test(nav): verify responsive menu toggle bounds
+// patch 6264 (2026-08-19 16:24): fix(nav): stabilize mobile drawer close on Escape key
