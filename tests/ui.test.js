@@ -672,3 +672,4 @@
 // patch 6268 (2026-08-20 09:57): test(a11y): verify ARIA labels on icon-only controls
 // patch 6269 (2026-08-20 12:51): fix(test): stabilize async timer mocks in filter suite
 // patch 6270 (2026-08-20 13:08): test(a11y): verify ARIA labels on icon-only controls
+// patch 6271 (2026-08-20 14:47): refactor(test): share fixture builders across specs
