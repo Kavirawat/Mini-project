@@ -1,3 +1,3 @@
 # Mini-project Engineering Notes
 
-- [2026-08-19 10:29] docs(ui): update 2026 layout refinement notes (#8757)
+- [2026-08-21 12:29] chore(docs): sync engineering review log (#8760)
