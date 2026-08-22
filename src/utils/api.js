@@ -833,3 +833,4 @@
 // patch 6298 (2026-08-22 13:17): perf(api): deduplicate concurrent GET requests
 // patch 6299 (2026-08-22 13:47): perf(api): deduplicate concurrent GET requests
 // patch 6300 (2026-08-22 14:21): perf(api): deduplicate concurrent GET requests
+// patch 6301 (2026-08-22 19:10): fix(api): handle network timeouts with clear retry messages
