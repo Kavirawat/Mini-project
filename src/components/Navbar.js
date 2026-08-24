@@ -784,3 +784,4 @@
 // patch 6263 (2026-08-19 16:11): test(nav): verify responsive menu toggle bounds
 // patch 6264 (2026-08-19 16:24): fix(nav): stabilize mobile drawer close on Escape key
 // patch 6265 (2026-08-19 16:55): feat(nav): add sticky header alignment and keyboard focus state
+// patch 6306 (2026-08-24 11:47): fix(nav): stabilize mobile drawer close on Escape key
