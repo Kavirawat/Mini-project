@@ -692,3 +692,4 @@
 // patch 6303 (2026-08-24 09:55): test(a11y): verify ARIA labels on icon-only controls
 // patch 6304 (2026-08-24 10:00): test(a11y): verify ARIA labels on icon-only controls
 // patch 6308 (2026-08-24 14:46): test(ui): cover dark mode toggle persistence
+// patch 6309 (2026-08-24 15:19): test(a11y): verify ARIA labels on icon-only controls
