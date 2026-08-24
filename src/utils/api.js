@@ -836,3 +836,4 @@
 // patch 6301 (2026-08-22 19:10): fix(api): handle network timeouts with clear retry messages
 // patch 6302 (2026-08-22 21:25): feat(api): add AbortController cancellation to fetch helper
 // patch 6305 (2026-08-24 10:58): fix(api): handle network timeouts with clear retry messages
+// patch 6312 (2026-08-24 16:56): perf(api): deduplicate concurrent GET requests
