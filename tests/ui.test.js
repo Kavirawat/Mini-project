@@ -690,3 +690,4 @@
 // patch 6292 (2026-08-21 21:46): refactor(test): share fixture builders across specs
 // patch 6293 (2026-08-21 23:13): test(ui): cover dark mode toggle persistence
 // patch 6303 (2026-08-24 09:55): test(a11y): verify ARIA labels on icon-only controls
+// patch 6304 (2026-08-24 10:00): test(a11y): verify ARIA labels on icon-only controls
