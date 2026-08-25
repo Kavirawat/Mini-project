@@ -643,3 +643,4 @@
 // patch 6318 (2026-08-25 09:59): refactor(state): simplify filter and search query helpers
 // patch 6319 (2026-08-25 10:52): fix(state): guard against malformed cached JSON payloads
 // patch 6320 (2026-08-25 11:31): refactor(state): simplify filter and search query helpers
+// patch 6321 (2026-08-25 12:20): fix(state): guard against malformed cached JSON payloads
