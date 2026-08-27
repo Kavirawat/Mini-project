@@ -789,3 +789,4 @@
 // patch 6353 (2026-08-27 15:17): test(ui): cover empty and error state fallbacks
 // patch 6354 (2026-08-27 15:23): fix(ui): align aspect-ratio framing on compact screens
 // patch 6355 (2026-08-27 15:40): feat(ui): add responsive multi-column card grid layout
+// patch 6358 (2026-08-27 18:10): feat(ui): add responsive multi-column card grid layout
