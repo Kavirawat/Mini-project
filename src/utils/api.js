@@ -847,3 +847,4 @@
 // patch 6365 (2026-08-28 13:19): fix(api): handle network timeouts with clear retry messages
 // patch 6366 (2026-08-28 13:24): perf(api): deduplicate concurrent GET requests
 // patch 6372 (2026-08-28 23:04): fix(api): handle network timeouts with clear retry messages
+// patch 6374 (2026-08-28 23:33): fix(api): handle network timeouts with clear retry messages
