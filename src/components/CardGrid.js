@@ -1,1 +1,1 @@
-// rev 08879 (2026-08-29 12:25): feat(ui): tune card grid gap across breakpoints
+// rev 08882 (2026-08-29 13:59): feat(ui): tune card grid gap across breakpoints
