@@ -835,3 +835,4 @@
 - [2026-08-31 17:00] chore(docs): update setup instructions and scripts
 - [2026-08-31 21:09] docs(perf): record Core Web Vitals optimization checklist
 - [2026-08-31 21:56] docs(perf): record Core Web Vitals optimization checklist
+- [2026-08-31 22:36] chore(docs): update setup instructions and scripts
