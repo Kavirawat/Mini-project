@@ -673,3 +673,4 @@
 // patch 6407 (2026-09-01 16:41): refactor(state): simplify filter and search query helpers
 // patch 6408 (2026-09-01 16:54): refactor(state): simplify filter and search query helpers
 // patch 6409 (2026-09-01 17:56): feat(state): persist user theme preference in localStorage
+// patch 6410 (2026-09-01 18:00): feat(state): persist user theme preference in localStorage
