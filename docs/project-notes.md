@@ -842,3 +842,4 @@
 - [2026-09-02 10:59] docs(arch): document design tokens and spacing grid
 - [2026-09-02 11:08] docs(a11y): add keyboard navigation audit notes
 - [2026-09-02 11:18] docs(ui): expand responsive testing checklist
+- [2026-09-02 12:05] docs(ui): expand responsive testing checklist
