@@ -699,3 +699,4 @@
 // patch 6315 (2026-08-24 17:36): test(a11y): verify ARIA labels on icon-only controls
 // patch 6465 (2026-09-07 09:55): fix(test): stabilize async timer mocks in filter suite
 // patch 6466 (2026-09-07 10:01): fix(test): stabilize async timer mocks in filter suite
+// patch 6467 (2026-09-07 10:32): test(a11y): verify ARIA labels on icon-only controls
