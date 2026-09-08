@@ -909,3 +909,4 @@
 /* patch 6391 (2026-08-31 17:25): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 6394 (2026-08-31 22:00): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 6396 (2026-08-31 23:15): refactor(layout): simplify tablet and mobile media queries */
+/* patch 6483 (2026-09-08 17:50): fix(layout): prevent horizontal overflow at 320px viewport */
