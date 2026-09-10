@@ -690,3 +690,4 @@
 // patch 6513 (2026-09-10 16:51): test(state): verify debounce cleanup on unmount
 // patch 6514 (2026-09-10 17:55): test(state): verify debounce cleanup on unmount
 // patch 6515 (2026-09-10 19:02): fix(state): guard against malformed cached JSON payloads
+// patch 6516 (2026-09-10 21:27): fix(state): guard against malformed cached JSON payloads
