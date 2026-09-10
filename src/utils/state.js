@@ -685,3 +685,4 @@
 // patch 6508 (2026-09-10 12:46): fix(state): guard against malformed cached JSON payloads
 // patch 6509 (2026-09-10 13:01): fix(state): guard against malformed cached JSON payloads
 // patch 6510 (2026-09-10 15:22): fix(state): reset pagination cursor when filter changes
+// patch 6511 (2026-09-10 15:26): fix(state): reset pagination cursor when filter changes
