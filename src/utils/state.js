@@ -697,3 +697,4 @@
 // patch 6523 (2026-09-11 11:34): test(state): verify debounce cleanup on unmount
 // patch 6525 (2026-09-11 11:48): fix(state): reset pagination cursor when filter changes
 // patch 6527 (2026-09-11 15:58): test(state): verify debounce cleanup on unmount
+// patch 6531 (2026-09-11 17:59): feat(state): persist user theme preference in localStorage
