@@ -720,3 +720,4 @@
 // patch 6528 (2026-09-11 16:02): test(a11y): verify ARIA labels on icon-only controls
 // patch 6529 (2026-09-11 16:05): fix(test): stabilize async timer mocks in filter suite
 // patch 6530 (2026-09-11 17:03): refactor(test): share fixture builders across specs
+// patch 6534 (2026-09-11 19:45): test(ui): cover dark mode toggle persistence
