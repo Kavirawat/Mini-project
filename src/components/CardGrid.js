@@ -820,3 +820,4 @@
 // patch 6540 (2026-09-12 14:07): feat(ui): add responsive multi-column card grid layout
 // patch 6541 (2026-09-12 14:14): feat(ui): add responsive multi-column card grid layout
 // patch 6542 (2026-09-12 14:25): feat(ui): add responsive multi-column card grid layout
+// patch 6547 (2026-09-14 11:35): fix(ui): align aspect-ratio framing on compact screens
