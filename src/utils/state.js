@@ -709,3 +709,4 @@
 // patch 6564 (2026-09-15 16:54): feat(state): persist user theme preference in localStorage
 // patch 6565 (2026-09-15 18:28): test(state): verify debounce cleanup on unmount
 // patch 6570 (2026-09-15 22:34): test(state): verify debounce cleanup on unmount
+// patch 6571 (2026-09-15 22:39): fix(state): reset pagination cursor when filter changes
