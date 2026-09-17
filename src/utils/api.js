@@ -861,3 +861,4 @@
 // patch 6587 (2026-09-16 17:03): refactor(api): centralize response status parsing
 // patch 6592 (2026-09-17 11:30): fix(api): handle network timeouts with clear retry messages
 // patch 6597 (2026-09-17 15:15): perf(api): deduplicate concurrent GET requests
+// patch 6598 (2026-09-17 18:39): fix(api): handle network timeouts with clear retry messages
