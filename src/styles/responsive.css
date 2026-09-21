@@ -930,3 +930,4 @@
 /* patch 6626 (2026-09-21 19:05): refactor(layout): simplify tablet and mobile media queries */
 /* patch 6627 (2026-09-21 21:25): refactor(layout): simplify tablet and mobile media queries */
 /* patch 6632 (2026-09-21 22:47): refactor(layout): simplify tablet and mobile media queries */
+/* patch 6634 (2026-09-21 23:06): fix(layout): preserve safe-area bottom padding on mobile */
