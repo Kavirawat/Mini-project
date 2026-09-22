@@ -1,1 +1,1 @@
-// rev 09295 (2026-09-18 19:20): feat(state): harden persisted filter state parsing
+// rev 09301 (2026-09-22 10:35): feat(state): harden persisted filter state parsing
