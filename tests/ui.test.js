@@ -745,3 +745,4 @@
 // patch 6685 (2026-09-24 13:04): fix(test): stabilize async timer mocks in filter suite
 // patch 6686 (2026-09-24 13:16): refactor(test): share fixture builders across specs
 // patch 6689 (2026-09-24 17:04): fix(test): stabilize async timer mocks in filter suite
+// patch 6693 (2026-09-24 18:26): fix(test): stabilize async timer mocks in filter suite
