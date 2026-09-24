@@ -888,3 +888,4 @@
 - [2026-09-24 15:03] chore(docs): update setup instructions and scripts
 - [2026-09-24 15:33] chore(docs): update setup instructions and scripts
 - [2026-09-24 17:09] chore(docs): update setup instructions and scripts
+- [2026-09-24 17:24] docs(ui): expand responsive testing checklist
