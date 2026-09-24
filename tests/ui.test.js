@@ -739,3 +739,4 @@
 // patch 6633 (2026-09-21 22:51): test(ui): cover dark mode toggle persistence
 // patch 6678 (2026-09-24 09:46): refactor(test): share fixture builders across specs
 // patch 6680 (2026-09-24 10:07): fix(test): stabilize async timer mocks in filter suite
+// patch 6681 (2026-09-24 11:14): test(ui): assert keyboard tab navigation inside modal dialog
