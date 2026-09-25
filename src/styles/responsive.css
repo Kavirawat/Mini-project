@@ -934,3 +934,4 @@
 /* patch 6698 (2026-09-25 09:49): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 6702 (2026-09-25 10:34): refactor(layout): simplify tablet and mobile media queries */
 /* patch 6703 (2026-09-25 10:43): perf(layout): remove unused animation keyframes */
+/* patch 6704 (2026-09-25 11:49): fix(layout): prevent horizontal overflow at 320px viewport */
