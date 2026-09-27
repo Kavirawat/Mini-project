@@ -1,1 +1,1 @@
-// rev 09350 (2026-09-27 20:44): feat(nav): polish sticky header responsiveness
+// rev 09351 (2026-09-27 20:52): fix(nav): refine keyboard navigation focus ring
