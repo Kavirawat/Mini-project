@@ -710,3 +710,4 @@
 // patch 6565 (2026-09-15 18:28): test(state): verify debounce cleanup on unmount
 // patch 6570 (2026-09-15 22:34): test(state): verify debounce cleanup on unmount
 // patch 6571 (2026-09-15 22:39): fix(state): reset pagination cursor when filter changes
+// patch 6718 (2026-09-28 12:45): test(state): verify debounce cleanup on unmount
