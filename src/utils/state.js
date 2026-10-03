@@ -718,3 +718,4 @@
 // patch 6765 (2026-10-03 10:37): test(state): verify debounce cleanup on unmount
 // patch 6768 (2026-10-03 11:56): fix(state): guard against malformed cached JSON payloads
 // patch 6769 (2026-10-03 17:00): feat(state): persist user theme preference in localStorage
+// patch 6771 (2026-10-03 19:56): refactor(state): simplify filter and search query helpers
