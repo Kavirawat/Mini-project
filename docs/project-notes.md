@@ -896,3 +896,4 @@
 - [2026-10-06 14:54] docs(a11y): add keyboard navigation audit notes
 - [2026-10-06 16:13] docs(a11y): add keyboard navigation audit notes
 - [2026-10-06 16:46] docs(perf): record Core Web Vitals optimization checklist
+- [2026-10-06 22:42] chore(docs): update setup instructions and scripts
