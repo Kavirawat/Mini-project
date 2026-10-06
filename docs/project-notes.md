@@ -894,3 +894,4 @@
 - [2026-09-24 19:27] chore(docs): update setup instructions and scripts
 - [2026-10-06 12:24] chore(docs): update setup instructions and scripts
 - [2026-10-06 14:54] docs(a11y): add keyboard navigation audit notes
+- [2026-10-06 16:13] docs(a11y): add keyboard navigation audit notes
