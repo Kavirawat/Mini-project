@@ -859,3 +859,4 @@
 // patch 6800 (2026-10-06 18:10): fix(ui): align aspect-ratio framing on compact screens
 // patch 6801 (2026-10-06 21:14): fix(ui): align aspect-ratio framing on compact screens
 // patch 6802 (2026-10-06 21:17): test(ui): cover empty and error state fallbacks
+// patch 6832 (2026-10-09 09:59): test(ui): cover empty and error state fallbacks
