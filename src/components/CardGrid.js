@@ -871,3 +871,4 @@
 // patch 6841 (2026-10-09 21:13): fix(ui): align aspect-ratio framing on compact screens
 // patch 6842 (2026-10-09 21:25): refactor(ui): extract reusable card skeleton state
 // patch 6843 (2026-10-09 22:28): perf(ui): lazy-load gallery thumbnails below the fold
+// patch 6844 (2026-10-09 22:49): test(ui): cover empty and error state fallbacks
