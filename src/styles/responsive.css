@@ -952,3 +952,4 @@
 /* patch 6825 (2026-10-08 15:54): perf(layout): remove unused animation keyframes */
 /* patch 6827 (2026-10-08 16:29): perf(layout): remove unused animation keyframes */
 /* patch 6849 (2026-10-10 18:18): perf(layout): remove unused animation keyframes */
+/* patch 6850 (2026-10-10 18:23): fix(layout): preserve safe-area bottom padding on mobile */
