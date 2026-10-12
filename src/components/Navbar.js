@@ -825,3 +825,4 @@
 // patch 6872 (2026-10-12 21:36): perf(nav): avoid redundant scroll listener re-renders
 // patch 6873 (2026-10-12 21:48): refactor(nav): unify active link state across routes
 // patch 6874 (2026-10-12 22:28): test(nav): verify responsive menu toggle bounds
+// patch 6875 (2026-10-12 22:44): test(nav): verify responsive menu toggle bounds
