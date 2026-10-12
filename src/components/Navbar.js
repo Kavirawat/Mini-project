@@ -816,3 +816,4 @@
 // patch 6863 (2026-10-12 13:15): fix(nav): stabilize mobile drawer close on Escape key
 // patch 6864 (2026-10-12 13:27): fix(nav): stabilize mobile drawer close on Escape key
 // patch 6865 (2026-10-12 14:50): test(nav): verify responsive menu toggle bounds
+// patch 6866 (2026-10-12 15:02): test(nav): verify responsive menu toggle bounds
