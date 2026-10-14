@@ -909,3 +909,4 @@
 - [2026-10-14 13:01] docs(ui): expand responsive testing checklist
 - [2026-10-14 15:54] docs(perf): record Core Web Vitals optimization checklist
 - [2026-10-14 17:11] chore(docs): update setup instructions and scripts
+- [2026-10-14 21:07] chore(docs): update setup instructions and scripts
