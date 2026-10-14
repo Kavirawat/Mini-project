@@ -960,3 +960,4 @@
 /* patch 6886 (2026-10-14 19:26): refactor(layout): simplify tablet and mobile media queries */
 /* patch 6888 (2026-10-14 21:10): feat(layout): add fluid clamp typography scale */
 /* patch 6889 (2026-10-14 22:10): perf(layout): remove unused animation keyframes */
+/* patch 6890 (2026-10-14 22:37): fix(layout): prevent horizontal overflow at 320px viewport */
