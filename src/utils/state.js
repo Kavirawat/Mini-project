@@ -735,3 +735,4 @@
 // patch 6898 (2026-10-15 12:15): refactor(state): simplify filter and search query helpers
 // patch 6900 (2026-10-15 12:29): fix(state): guard against malformed cached JSON payloads
 // patch 6902 (2026-10-15 12:59): fix(state): reset pagination cursor when filter changes
+// patch 6903 (2026-10-15 14:36): fix(state): reset pagination cursor when filter changes
