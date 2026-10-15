@@ -733,3 +733,4 @@
 // patch 6894 (2026-10-15 10:08): test(state): verify debounce cleanup on unmount
 // patch 6895 (2026-10-15 10:44): test(state): verify debounce cleanup on unmount
 // patch 6898 (2026-10-15 12:15): refactor(state): simplify filter and search query helpers
+// patch 6900 (2026-10-15 12:29): fix(state): guard against malformed cached JSON payloads
