@@ -966,3 +966,4 @@
 /* patch 6911 (2026-10-16 15:19): perf(layout): remove unused animation keyframes */
 /* patch 6914 (2026-10-16 17:18): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 6917 (2026-10-16 19:06): fix(layout): preserve safe-area bottom padding on mobile */
+/* patch 6920 (2026-10-16 22:24): feat(layout): add fluid clamp typography scale */
