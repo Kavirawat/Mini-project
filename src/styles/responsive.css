@@ -969,3 +969,4 @@
 /* patch 6920 (2026-10-16 22:24): feat(layout): add fluid clamp typography scale */
 /* patch 6925 (2026-10-19 12:11): refactor(layout): simplify tablet and mobile media queries */
 /* patch 6926 (2026-10-19 12:44): refactor(layout): simplify tablet and mobile media queries */
+/* patch 6928 (2026-10-19 13:28): fix(layout): prevent horizontal overflow at 320px viewport */
