@@ -1,1 +1,1 @@
-// rev 09798 (2026-10-19 21:15): fix(nav): refine keyboard navigation focus ring
+// rev 09805 (2026-10-20 16:27): fix(nav): refine keyboard navigation focus ring
