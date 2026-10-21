@@ -933,3 +933,4 @@
 - [2026-10-21 17:03] docs(a11y): add keyboard navigation audit notes
 - [2026-10-21 18:15] chore(docs): update setup instructions and scripts
 - [2026-10-21 18:29] docs(arch): document design tokens and spacing grid
+- [2026-10-21 22:30] chore(docs): update setup instructions and scripts
