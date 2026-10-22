@@ -775,3 +775,4 @@
 // patch 6831 (2026-10-08 22:35): test(ui): cover dark mode toggle persistence
 // patch 6854 (2026-10-11 11:56): test(a11y): verify ARIA labels on icon-only controls
 // patch 6855 (2026-10-11 14:05): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 6985 (2026-10-22 09:47): test(ui): cover dark mode toggle persistence
