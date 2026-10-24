@@ -785,3 +785,4 @@
 // patch 7001 (2026-10-22 23:32): test(ui): cover dark mode toggle persistence
 // patch 7018 (2026-10-24 10:49): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 7023 (2026-10-24 13:20): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 7027 (2026-10-24 20:22): test(ui): cover dark mode toggle persistence
