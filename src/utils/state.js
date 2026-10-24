@@ -741,3 +741,4 @@
 // patch 6974 (2026-10-21 15:20): feat(state): persist user theme preference in localStorage
 // patch 7017 (2026-10-24 10:43): refactor(state): simplify filter and search query helpers
 // patch 7019 (2026-10-24 10:55): feat(state): persist user theme preference in localStorage
+// patch 7020 (2026-10-24 11:59): fix(state): guard against malformed cached JSON payloads
