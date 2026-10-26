@@ -752,3 +752,4 @@
 // patch 7040 (2026-10-26 16:15): fix(state): guard against malformed cached JSON payloads
 // patch 7042 (2026-10-26 16:52): test(state): verify debounce cleanup on unmount
 // patch 7044 (2026-10-26 17:42): fix(state): guard against malformed cached JSON payloads
+// patch 7045 (2026-10-26 17:48): feat(state): persist user theme preference in localStorage
