@@ -981,3 +981,4 @@
 /* patch 6998 (2026-10-22 21:12): fix(layout): prevent horizontal overflow at 320px viewport */
 /* patch 7030 (2026-10-26 10:56): fix(layout): preserve safe-area bottom padding on mobile */
 /* patch 7034 (2026-10-26 13:03): fix(layout): preserve safe-area bottom padding on mobile */
+/* patch 7035 (2026-10-26 13:18): perf(layout): remove unused animation keyframes */
