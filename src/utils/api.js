@@ -888,3 +888,4 @@
 // patch 7061 (2026-10-27 21:38): perf(api): deduplicate concurrent GET requests
 // patch 7064 (2026-10-27 22:39): fix(api): handle network timeouts with clear retry messages
 // patch 7065 (2026-10-27 22:49): perf(api): deduplicate concurrent GET requests
+// patch 7066 (2026-10-27 22:56): refactor(api): centralize response status parsing
