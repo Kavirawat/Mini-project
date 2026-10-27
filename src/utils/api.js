@@ -885,3 +885,4 @@
 // patch 7054 (2026-10-27 12:13): refactor(api): centralize response status parsing
 // patch 7057 (2026-10-27 17:41): fix(api): handle network timeouts with clear retry messages
 // patch 7058 (2026-10-27 18:14): test(api): validate query string serialization edge cases
+// patch 7061 (2026-10-27 21:38): perf(api): deduplicate concurrent GET requests
