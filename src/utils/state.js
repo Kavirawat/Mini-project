@@ -758,3 +758,4 @@
 // patch 7073 (2026-10-28 11:42): refactor(state): simplify filter and search query helpers
 // patch 7076 (2026-10-28 13:01): fix(state): guard against malformed cached JSON payloads
 // patch 7079 (2026-10-28 15:38): test(state): verify debounce cleanup on unmount
+// patch 7081 (2026-10-28 17:34): refactor(state): simplify filter and search query helpers
