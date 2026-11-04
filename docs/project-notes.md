@@ -949,3 +949,4 @@
 - [2026-11-04 15:41] docs(arch): document design tokens and spacing grid
 - [2026-11-04 17:09] docs(ui): expand responsive testing checklist
 - [2026-11-04 23:07] chore(docs): update setup instructions and scripts
+- [2026-11-04 23:15] docs(arch): document design tokens and spacing grid
