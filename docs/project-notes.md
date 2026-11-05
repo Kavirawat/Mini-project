@@ -951,3 +951,4 @@
 - [2026-11-04 23:07] chore(docs): update setup instructions and scripts
 - [2026-11-04 23:15] docs(arch): document design tokens and spacing grid
 - [2026-11-05 10:33] docs(perf): record Core Web Vitals optimization checklist
+- [2026-11-05 10:46] docs(perf): record Core Web Vitals optimization checklist
