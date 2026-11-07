@@ -913,3 +913,4 @@
 // patch 7175 (2026-11-07 21:10): fix(api): handle network timeouts with clear retry messages
 // patch 7176 (2026-11-07 21:37): fix(api): handle network timeouts with clear retry messages
 // patch 7177 (2026-11-07 22:00): fix(api): handle network timeouts with clear retry messages
+// patch 7178 (2026-11-07 22:04): test(api): validate query string serialization edge cases
