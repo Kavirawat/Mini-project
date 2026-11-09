@@ -919,3 +919,4 @@
 // patch 7182 (2026-11-09 12:47): test(api): validate query string serialization edge cases
 // patch 7184 (2026-11-09 14:53): fix(api): handle network timeouts with clear retry messages
 // patch 7185 (2026-11-09 16:41): perf(api): deduplicate concurrent GET requests
+// patch 7186 (2026-11-09 17:20): fix(api): handle network timeouts with clear retry messages
