@@ -873,3 +873,4 @@
 // patch 7274 (2026-11-17 21:10): fix(nav): stabilize mobile drawer close on Escape key
 // patch 7275 (2026-11-17 21:23): perf(nav): avoid redundant scroll listener re-renders
 // patch 7276 (2026-11-17 21:26): test(nav): verify responsive menu toggle bounds
+// patch 7277 (2026-11-17 21:29): refactor(nav): unify active link state across routes
