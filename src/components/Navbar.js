@@ -870,3 +870,4 @@
 // patch 7271 (2026-11-17 16:17): refactor(nav): unify active link state across routes
 // patch 7272 (2026-11-17 19:05): perf(nav): avoid redundant scroll listener re-renders
 // patch 7273 (2026-11-17 21:07): refactor(nav): unify active link state across routes
+// patch 7274 (2026-11-17 21:10): fix(nav): stabilize mobile drawer close on Escape key
