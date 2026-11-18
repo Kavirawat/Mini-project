@@ -925,3 +925,4 @@
 // patch 7242 (2026-11-14 12:18): test(api): validate query string serialization edge cases
 // patch 7246 (2026-11-14 19:36): refactor(api): centralize response status parsing
 // patch 7283 (2026-11-18 15:37): feat(api): add AbortController cancellation to fetch helper
+// patch 7285 (2026-11-18 17:11): test(api): validate query string serialization edge cases
