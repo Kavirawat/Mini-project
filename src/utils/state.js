@@ -774,3 +774,4 @@
 // patch 7141 (2026-11-04 22:59): fix(state): reset pagination cursor when filter changes
 // patch 7296 (2026-11-19 11:37): fix(state): guard against malformed cached JSON payloads
 // patch 7298 (2026-11-19 12:34): fix(state): guard against malformed cached JSON payloads
+// patch 7299 (2026-11-19 12:40): refactor(state): simplify filter and search query helpers
