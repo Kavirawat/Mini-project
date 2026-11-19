@@ -929,3 +929,4 @@
 // patch 7290 (2026-11-18 22:22): perf(api): deduplicate concurrent GET requests
 // patch 7295 (2026-11-19 11:12): test(api): validate query string serialization edge cases
 // patch 7297 (2026-11-19 11:56): fix(api): handle network timeouts with clear retry messages
+// patch 7301 (2026-11-19 14:51): feat(api): add AbortController cancellation to fetch helper
