@@ -879,3 +879,4 @@
 // patch 7323 (2026-11-23 12:01): refactor(nav): unify active link state across routes
 // patch 7325 (2026-11-23 12:48): perf(nav): avoid redundant scroll listener re-renders
 // patch 7326 (2026-11-23 12:56): refactor(nav): unify active link state across routes
+// patch 7329 (2026-11-23 15:02): perf(nav): avoid redundant scroll listener re-renders
