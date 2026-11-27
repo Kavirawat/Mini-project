@@ -1023,3 +1023,4 @@
 /* patch 7376 (2026-11-27 10:32): feat(layout): add fluid clamp typography scale */
 /* patch 7379 (2026-11-27 16:23): perf(layout): remove unused animation keyframes */
 /* patch 7380 (2026-11-27 17:14): perf(layout): remove unused animation keyframes */
+/* patch 7382 (2026-11-27 19:05): fix(layout): prevent horizontal overflow at 320px viewport */
