@@ -1038,3 +1038,4 @@
 /* patch 7395 (2026-11-29 17:27): refactor(layout): simplify tablet and mobile media queries */
 /* patch 7396 (2026-11-29 19:09): perf(layout): remove unused animation keyframes */
 /* patch 7397 (2026-11-29 19:16): perf(layout): remove unused animation keyframes */
+/* patch 7398 (2026-11-29 19:29): fix(layout): prevent horizontal overflow at 320px viewport */
