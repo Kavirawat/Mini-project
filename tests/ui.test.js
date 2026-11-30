@@ -830,3 +830,4 @@
 // patch 7409 (2026-11-30 21:55): test(a11y): verify ARIA labels on icon-only controls
 // patch 7410 (2026-11-30 22:13): test(a11y): verify ARIA labels on icon-only controls
 // patch 7411 (2026-11-30 22:38): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 7412 (2026-11-30 23:15): test(ui): assert keyboard tab navigation inside modal dialog
