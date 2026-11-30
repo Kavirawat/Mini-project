@@ -820,3 +820,4 @@
 // patch 7399 (2026-11-30 10:08): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 7400 (2026-11-30 10:51): test(ui): cover dark mode toggle persistence
 // patch 7401 (2026-11-30 10:54): refactor(test): share fixture builders across specs
+// patch 7402 (2026-11-30 11:28): test(ui): cover dark mode toggle persistence
