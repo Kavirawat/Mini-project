@@ -822,3 +822,4 @@
 // patch 7401 (2026-11-30 10:54): refactor(test): share fixture builders across specs
 // patch 7402 (2026-11-30 11:28): test(ui): cover dark mode toggle persistence
 // patch 7403 (2026-11-30 14:34): refactor(test): share fixture builders across specs
+// patch 7404 (2026-11-30 15:54): test(ui): cover dark mode toggle persistence
