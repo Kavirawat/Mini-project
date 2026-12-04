@@ -972,3 +972,4 @@
 // patch 7479 (2026-12-04 18:07): test(api): validate query string serialization edge cases
 // patch 7480 (2026-12-04 19:02): refactor(api): centralize response status parsing
 // patch 7481 (2026-12-04 19:28): refactor(api): centralize response status parsing
+// patch 7482 (2026-12-04 19:32): fix(api): handle network timeouts with clear retry messages
