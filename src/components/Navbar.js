@@ -902,3 +902,4 @@
 // patch 7560 (2026-12-11 15:09): test(nav): verify responsive menu toggle bounds
 // patch 7561 (2026-12-11 15:18): perf(nav): avoid redundant scroll listener re-renders
 // patch 7562 (2026-12-11 15:24): test(nav): verify responsive menu toggle bounds
+// patch 7563 (2026-12-11 15:28): refactor(nav): unify active link state across routes
