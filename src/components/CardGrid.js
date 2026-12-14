@@ -956,3 +956,4 @@
 // patch 7579 (2026-12-14 15:57): fix(ui): align aspect-ratio framing on compact screens
 // patch 7580 (2026-12-14 17:53): perf(ui): lazy-load gallery thumbnails below the fold
 // patch 7582 (2026-12-14 19:41): perf(ui): lazy-load gallery thumbnails below the fold
+// patch 7584 (2026-12-14 22:18): perf(ui): lazy-load gallery thumbnails below the fold
