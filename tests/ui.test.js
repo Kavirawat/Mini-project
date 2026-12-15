@@ -851,3 +851,4 @@
 // patch 7587 (2026-12-15 11:03): refactor(test): share fixture builders across specs
 // patch 7588 (2026-12-15 11:40): refactor(test): share fixture builders across specs
 // patch 7589 (2026-12-15 11:45): test(ui): assert keyboard tab navigation inside modal dialog
+// patch 7593 (2026-12-15 16:51): test(a11y): verify ARIA labels on icon-only controls
