@@ -907,3 +907,4 @@
 // patch 7565 (2026-12-11 21:41): feat(nav): add sticky header alignment and keyboard focus state
 // patch 7566 (2026-12-11 22:05): refactor(nav): unify active link state across routes
 // patch 7567 (2026-12-11 23:08): perf(nav): avoid redundant scroll listener re-renders
+// patch 7604 (2026-12-16 10:31): feat(nav): add sticky header alignment and keyboard focus state
