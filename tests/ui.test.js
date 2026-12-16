@@ -859,3 +859,4 @@
 // patch 7603 (2026-12-16 10:17): test(ui): cover dark mode toggle persistence
 // patch 7605 (2026-12-16 10:36): fix(test): stabilize async timer mocks in filter suite
 // patch 7607 (2026-12-16 11:49): fix(test): stabilize async timer mocks in filter suite
+// patch 7609 (2026-12-16 12:06): refactor(test): share fixture builders across specs
