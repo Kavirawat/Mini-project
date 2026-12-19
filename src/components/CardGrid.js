@@ -962,3 +962,4 @@
 // patch 7639 (2026-12-19 11:21): test(ui): cover empty and error state fallbacks
 // patch 7640 (2026-12-19 14:01): fix(ui): align aspect-ratio framing on compact screens
 // patch 7641 (2026-12-19 14:28): feat(ui): add responsive multi-column card grid layout
+// patch 7644 (2026-12-19 17:36): refactor(ui): extract reusable card skeleton state
