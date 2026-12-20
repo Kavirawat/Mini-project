@@ -980,3 +980,4 @@
 - [2026-12-08 12:29] docs(a11y): add keyboard navigation audit notes
 - [2026-12-08 16:54] docs(arch): document design tokens and spacing grid
 - [2026-12-20 10:50] docs(perf): record Core Web Vitals optimization checklist
+- [2026-12-20 10:53] docs(a11y): add keyboard navigation audit notes
