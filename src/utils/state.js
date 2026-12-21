@@ -846,3 +846,4 @@
 // patch 7662 (2026-12-21 13:10): refactor(state): simplify filter and search query helpers
 // patch 7663 (2026-12-21 18:14): test(state): verify debounce cleanup on unmount
 // patch 7664 (2026-12-21 18:52): feat(state): persist user theme preference in localStorage
+// patch 7665 (2026-12-21 21:57): fix(state): reset pagination cursor when filter changes
