@@ -1072,3 +1072,4 @@
 /* patch 7596 (2026-12-15 18:41): perf(layout): remove unused animation keyframes */
 /* patch 7597 (2026-12-15 22:39): feat(layout): add fluid clamp typography scale */
 /* patch 7599 (2026-12-15 23:21): refactor(layout): simplify tablet and mobile media queries */
+/* patch 7670 (2026-12-22 12:00): fix(layout): preserve safe-area bottom padding on mobile */
