@@ -978,3 +978,4 @@
 // patch 7676 (2026-12-22 15:18): feat(ui): add responsive multi-column card grid layout
 // patch 7677 (2026-12-22 16:11): test(ui): cover empty and error state fallbacks
 // patch 7679 (2026-12-22 17:44): test(ui): cover empty and error state fallbacks
+// patch 7682 (2026-12-22 18:49): perf(ui): lazy-load gallery thumbnails below the fold
