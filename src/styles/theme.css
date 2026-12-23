@@ -1025,3 +1025,4 @@
 /* patch 7695 (2026-12-23 17:59): fix(theme): improve button and border WCAG AA contrast */
 /* patch 7696 (2026-12-23 18:03): feat(theme): add light and dark semantic color tokens */
 /* patch 7697 (2026-12-23 21:00): fix(theme): align focus-visible outline across interactive controls */
+/* patch 7698 (2026-12-23 23:45): refactor(theme): standardize 8pt spacing scale variables */
