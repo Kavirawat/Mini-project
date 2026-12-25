@@ -850,3 +850,4 @@
 // patch 7666 (2026-12-21 22:18): test(state): verify debounce cleanup on unmount
 // patch 7667 (2026-12-21 22:32): fix(state): guard against malformed cached JSON payloads
 // patch 7668 (2026-12-21 23:15): test(state): verify debounce cleanup on unmount
+// patch 7714 (2026-12-25 11:47): feat(state): persist user theme preference in localStorage
