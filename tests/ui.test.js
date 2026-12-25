@@ -876,3 +876,4 @@
 // patch 7711 (2026-12-25 10:05): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 7712 (2026-12-25 10:19): test(ui): assert keyboard tab navigation inside modal dialog
 // patch 7715 (2026-12-25 15:45): refactor(test): share fixture builders across specs
+// patch 7717 (2026-12-25 17:10): refactor(test): share fixture builders across specs
