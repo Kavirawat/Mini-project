@@ -988,3 +988,4 @@
 // patch 7735 (2026-12-27 19:15): fix(api): handle network timeouts with clear retry messages
 // patch 7736 (2026-12-27 21:06): refactor(api): centralize response status parsing
 // patch 7737 (2026-12-27 21:33): test(api): validate query string serialization edge cases
+// patch 7738 (2026-12-27 22:14): feat(api): add AbortController cancellation to fetch helper
