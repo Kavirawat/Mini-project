@@ -926,3 +926,4 @@
 // patch 7758 (2026-12-29 13:00): feat(nav): add sticky header alignment and keyboard focus state
 // patch 7759 (2026-12-29 13:27): test(nav): verify responsive menu toggle bounds
 // patch 7760 (2026-12-29 15:51): refactor(nav): unify active link state across routes
+// patch 7761 (2026-12-29 18:03): test(nav): verify responsive menu toggle bounds
