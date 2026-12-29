@@ -922,3 +922,4 @@
 // patch 7706 (2026-12-24 19:04): feat(nav): add sticky header alignment and keyboard focus state
 // patch 7710 (2026-12-24 22:04): feat(nav): add sticky header alignment and keyboard focus state
 // patch 7752 (2026-12-29 10:37): test(nav): verify responsive menu toggle bounds
+// patch 7753 (2026-12-29 10:50): fix(nav): stabilize mobile drawer close on Escape key
